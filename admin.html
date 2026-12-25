@@ -1,0 +1,272 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Audisyo — Panel Admin</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+<link rel="icon" href="assets/img/logo.png">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="admin" class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-surface text-on-surface">
+
+    <!-- Navbar -->
+    <header class="sticky top-0 z-30 bg-surface-card border-b border-outline-subtle">
+      <div class="max-w-6xl mx-auto px-gutter-md md:px-gutter-lg py-gutter-sm md:py-gutter-md flex items-center justify-between gap-gutter-md">
+        <a href="index.html" class="flex items-center gap-gutter-sm shrink-0 rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <img src="assets/img/logo.png" alt="Logo Audisyo — Platform Informasi Pencari Bakat Indonesia" class="h-10 md:h-12 w-auto object-contain rounded-sm">
+        </a>
+
+        <nav aria-label="Navigasi utama" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="index.html" class="font-body text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change py-gutter-xs">Beranda</a>
+          <a href="kategori.html" class="font-body text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change py-gutter-xs">Kategori Audisi</a>
+          <a href="penyelenggara.html" class="font-body text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change py-gutter-xs">Panel Penyelenggara</a>
+          <a href="admin.html" class="font-body text-label-lg text-primary border-b-2 border-primary py-gutter-xs">Panel Admin</a>
+        </nav>
+
+        <div class="hidden lg:flex items-center gap-gutter-sm shrink-0">
+          <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-primary-container text-on-primary-container font-body text-label-sm">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">admin_panel_settings</span>
+            <span>Admin Audisyo</span>
+          </span>
+        </div>
+
+        <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu-panel" aria-label="Buka menu navigasi" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-subtle text-primary hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+        </button>
+      </div>
+
+      <div id="mobile-menu-panel" hidden class="lg:hidden border-t border-outline-subtle bg-surface-card px-gutter-md py-gutter-md">
+        <nav aria-label="Navigasi seluler" class="flex flex-col gap-gutter-sm">
+          <a href="index.html" class="px-gutter-md py-gutter-sm rounded text-on-surface hover:bg-surface-subtle font-body text-label-lg">Beranda</a>
+          <a href="kategori.html" class="px-gutter-md py-gutter-sm rounded text-on-surface hover:bg-surface-subtle font-body text-label-lg">Kategori Audisi</a>
+          <a href="penyelenggara.html" class="px-gutter-md py-gutter-sm rounded text-on-surface hover:bg-surface-subtle font-body text-label-lg">Panel Penyelenggara</a>
+          <a href="admin.html" class="px-gutter-md py-gutter-sm rounded bg-primary-container text-on-primary-container font-body text-label-lg">Panel Admin</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="panel-admin" class="flex-1 py-gutter-xl px-gutter-md md:px-gutter-lg">
+      <div class="max-w-6xl mx-auto flex flex-col gap-gutter-xl">
+
+        <!-- Header -->
+        <section class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <h1 class="font-display text-display-lg-mobile md:text-headline-lg text-on-surface">Panel Admin Audisyo</h1>
+            <p class="font-body text-body-lg text-on-surface-muted max-w-2xl">
+              Kelola enam kategori utama lintas bidang, subkategori Musik, dan verifikasi status program audisi dari sumber publik.
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center gap-gutter-sm shrink-0">
+            <span class="px-gutter-md py-gutter-xs rounded-full bg-status-open-bg text-on-status-open-bg font-body text-label-sm tabular-nums">6 Buka</span>
+            <span class="px-gutter-md py-gutter-xs rounded-full bg-surface-card border border-outline-subtle text-on-surface-muted font-body text-label-sm tabular-nums">7 Periode berlalu</span>
+            <span class="px-gutter-md py-gutter-xs rounded-full bg-surface-subtle text-on-surface-subtle font-body text-label-sm tabular-nums">1 Ditutup</span>
+          </div>
+        </section>
+
+        <!-- 6 Kategori Utama Overview -->
+        <section class="bg-surface-card rounded-xl border border-outline-subtle p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">
+            <h2 class="font-headline text-headline-sm text-on-surface">Taksonomi 6 Kategori Utama</h2>
+            <span class="font-body text-label-sm text-on-surface-muted">Lintas Bidang + Subkategori Musik</span>
+          </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-gutter-md">
+            <div class="p-gutter-md rounded-lg bg-surface border border-outline-subtle flex flex-col gap-gutter-xs">
+              <span class="w-9 h-9 rounded-full bg-primary-container text-primary flex items-center justify-center"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">music_note</span></span>
+              <p class="font-body text-label-lg text-on-surface">Musik</p>
+              <p class="font-body text-label-sm text-primary tabular-nums">14 program</p>
+            </div>
+            <div class="p-gutter-md rounded-lg bg-surface border border-outline-subtle flex flex-col gap-gutter-xs">
+              <span class="w-9 h-9 rounded-full bg-accent-container text-on-accent-container flex items-center justify-center"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">theater_comedy</span></span>
+              <p class="font-body text-label-lg text-on-surface">Akting</p>
+              <p class="font-body text-label-sm text-on-surface-muted tabular-nums">1 program (Ditutup)</p>
+            </div>
+            <div class="p-gutter-md rounded-lg bg-surface border border-outline-subtle flex flex-col gap-gutter-xs">
+              <span class="w-9 h-9 rounded-full bg-primary-container text-primary flex items-center justify-center"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">checkroom</span></span>
+              <p class="font-body text-label-lg text-on-surface">Modeling</p>
+              <p class="font-body text-label-sm text-on-surface-muted tabular-nums">0 program</p>
+            </div>
+            <div class="p-gutter-md rounded-lg bg-surface border border-outline-subtle flex flex-col gap-gutter-xs">
+              <span class="w-9 h-9 rounded-full bg-accent-container text-on-accent-container flex items-center justify-center"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">directions_run</span></span>
+              <p class="font-body text-label-lg text-on-surface">Dance</p>
+              <p class="font-body text-label-sm text-primary tabular-nums">2 program</p>
+            </div>
+            <div class="p-gutter-md rounded-lg bg-surface border border-outline-subtle flex flex-col gap-gutter-xs">
+              <span class="w-9 h-9 rounded-full bg-primary-container text-primary flex items-center justify-center"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu_book</span></span>
+              <p class="font-body text-label-lg text-on-surface">Keagamaan</p>
+              <p class="font-body text-label-sm text-on-surface-muted tabular-nums">0 program</p>
+            </div>
+            <div class="p-gutter-md rounded-lg bg-surface border border-outline-subtle flex flex-col gap-gutter-xs">
+              <span class="w-9 h-9 rounded-full bg-accent-container text-on-accent-container flex items-center justify-center"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">sports_soccer</span></span>
+              <p class="font-body text-label-lg text-on-surface">Olahraga</p>
+              <p class="font-body text-label-sm text-on-surface-muted tabular-nums">0 program</p>
+            </div>
+          </div>
+
+          <div class="pt-gutter-sm border-t border-outline-subtle flex flex-wrap items-center gap-gutter-sm">
+            <span class="font-body text-label-sm text-on-surface-muted">Subkategori Musik:</span>
+            <span class="px-gutter-md py-gutter-xs rounded-full bg-surface border border-outline-subtle font-body text-label-sm text-on-surface">Vokal</span>
+            <span class="px-gutter-md py-gutter-xs rounded-full bg-surface border border-outline-subtle font-body text-label-sm text-on-surface">Dangdut</span>
+            <span class="px-gutter-md py-gutter-xs rounded-full bg-surface border border-outline-subtle font-body text-label-sm text-on-surface">Idol Group</span>
+            <span class="px-gutter-md py-gutter-xs rounded-full bg-surface border border-outline-subtle font-body text-label-sm text-on-surface">Band</span>
+            <span class="px-gutter-md py-gutter-xs rounded-full bg-surface border border-outline-subtle font-body text-label-sm text-on-surface">Teater Musikal</span>
+            <span class="px-gutter-md py-gutter-xs rounded-full bg-surface border border-outline-subtle font-body text-label-sm text-on-surface">Paduan Suara</span>
+          </div>
+        </section>
+
+        <!-- Moderasi & Pemetaan Kategori -->
+        <section class="bg-surface-card rounded-xl border border-outline-subtle p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+            <div>
+              <h2 class="font-headline text-headline-sm text-on-surface">Pemetaan &amp; Status Program</h2>
+              <p class="font-body text-body-md text-on-surface-muted">Saring daftar program terverifikasi berdasarkan enam kategori utama.</p>
+            </div>
+            <label class="flex items-center gap-gutter-sm">
+              <span class="font-body text-label-sm text-on-surface-muted shrink-0">Kategori:</span>
+              <select id="admin-cat-filter" class="min-h-10 px-gutter-md rounded bg-surface border border-outline-subtle font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary-container">
+                <option value>Semua Kategori</option>
+                <option value="Musik">Musik</option>
+                <option value="Akting">Akting</option>
+                <option value="Modeling">Modeling</option>
+                <option value="Dance">Dance</option>
+                <option value="Keagamaan">Keagamaan</option>
+                <option value="Olahraga">Olahraga</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="border-b border-outline-subtle text-on-surface-muted font-body text-label-sm">
+                  <th class="py-gutter-sm pr-gutter-md font-medium">Program</th>
+                  <th class="py-gutter-sm px-gutter-md font-medium">Penyelenggara</th>
+                  <th class="py-gutter-sm px-gutter-md font-medium">Kategori Lintas Bidang</th>
+                  <th class="py-gutter-sm px-gutter-md font-medium">Status</th>
+                </tr>
+              </thead>
+              <tbody id="admin-table-body" class="divide-y divide-outline-subtle font-body text-body-md">
+                <tr class="admin-row" data-cats="Musik">
+                  <td class="py-gutter-md pr-gutter-md font-semibold text-on-surface">The Icon Indonesia Season 2</td>
+                  <td class="py-gutter-md px-gutter-md text-on-surface-muted">SCTV</td>
+                  <td class="py-gutter-md px-gutter-md text-on-surface">Musik (Vokal)</td>
+                  <td class="py-gutter-md px-gutter-md"><span class="px-gutter-sm py-gutter-xs rounded-full bg-status-open-bg text-on-status-open-bg text-label-sm">Buka</span></td>
+                </tr>
+                <tr class="admin-row" data-cats="Musik,Dance">
+                  <td class="py-gutter-md pr-gutter-md font-semibold text-on-surface">JKT48 Generasi ke-15</td>
+                  <td class="py-gutter-md px-gutter-md text-on-surface-muted">JKT48 Operation Team</td>
+                  <td class="py-gutter-md px-gutter-md text-on-surface">Musik (Idol Group), Dance</td>
+                  <td class="py-gutter-md px-gutter-md"><span class="px-gutter-sm py-gutter-xs rounded-full bg-status-open-bg text-on-status-open-bg text-label-sm">Buka</span></td>
+                </tr>
+                <tr class="admin-row" data-cats="Musik,Akting,Dance">
+                  <td class="py-gutter-md pr-gutter-md font-semibold text-on-surface">Musikal Nada-Nada Cinta Rossa 2027</td>
+                  <td class="py-gutter-md px-gutter-md text-on-surface-muted">Inspire Production Hub</td>
+                  <td class="py-gutter-md px-gutter-md text-on-surface">Musik (Teater Musikal), Akting, Dance</td>
+                  <td class="py-gutter-md px-gutter-md"><span class="px-gutter-sm py-gutter-xs rounded-full bg-surface-subtle text-on-surface-subtle text-label-sm">Ditutup</span></td>
+                </tr>
+                <tr class="admin-row" data-cats="Musik">
+                  <td class="py-gutter-md pr-gutter-md font-semibold text-on-surface">Bintang Pantura 2026</td>
+                  <td class="py-gutter-md px-gutter-md text-on-surface-muted">Indosiar</td>
+                  <td class="py-gutter-md px-gutter-md text-on-surface">Musik (Dangdut)</td>
+                  <td class="py-gutter-md px-gutter-md"><span class="px-gutter-sm py-gutter-xs rounded-full bg-status-open-bg text-on-status-open-bg text-label-sm">Buka</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div id="admin-empty-state" hidden class="py-gutter-xl text-center flex flex-col items-center gap-gutter-sm">
+            <p class="font-headline text-headline-sm text-on-surface">Belum ada audisi yang dibuka di kategori ini</p>
+            <p class="font-body text-body-md text-on-surface-muted">Kategori ini belum memiliki entri audisi terverifikasi.</p>
+          </div>
+        </section>
+
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-surface-card border-t border-outline-subtle py-gutter-xl px-gutter-md md:px-gutter-lg mt-auto">
+      <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-md">
+          <img src="assets/img/logo.png" alt="Logo Audisyo" class="h-10 w-auto object-contain rounded-sm">
+          <div>
+            <p class="font-headline text-headline-sm text-on-surface">Audisyo</p>
+            <p class="font-body text-body-md text-on-surface-muted">Platform Informasi Pencari Bakat Indonesia • Sumber publik per 24 Desember 2026</p>
+          </div>
+        </div>
+        <nav aria-label="Navigasi footer" class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="index.html" class="font-body text-body-md text-on-surface-muted hover:text-primary">Beranda</a>
+          <a href="kategori.html" class="font-body text-body-md text-on-surface-muted hover:text-primary">Kategori Audisi</a>
+          <a href="penyelenggara.html" class="font-body text-body-md text-on-surface-muted hover:text-primary">Panel Penyelenggara</a>
+          <a href="admin.html" class="font-body text-body-md text-on-surface-muted hover:text-primary">Panel Admin</a>
+        </nav>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="assets/js/data.js"></script>
+<script src="assets/js/pre.js"></script>
+<script>
+    (function () {
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenuPanel = document.getElementById('mobile-menu-panel');
+      if (mobileMenuBtn && mobileMenuPanel) {
+        mobileMenuBtn.addEventListener('click', function () {
+          const isHidden = mobileMenuPanel.hasAttribute('hidden');
+          if (isHidden) {
+            mobileMenuPanel.removeAttribute('hidden');
+            mobileMenuBtn.setAttribute('aria-expanded', 'true');
+          } else {
+            mobileMenuPanel.setAttribute('hidden', '');
+            mobileMenuBtn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      const catFilter = document.getElementById('admin-cat-filter');
+      const rows = document.querySelectorAll('.admin-row');
+      const emptyState = document.getElementById('admin-empty-state');
+      if (catFilter) {
+        catFilter.addEventListener('change', function () {
+          const chosen = catFilter.value;
+          let count = 0;
+          rows.forEach(function (row) {
+            const cats = (row.dataset.cats || '').split(',');
+            if (!chosen || cats.includes(chosen)) {
+              row.removeAttribute('hidden');
+              count += 1;
+            } else {
+              row.setAttribute('hidden', '');
+            }
+          });
+          if (emptyState) {
+            if (count === 0) {
+              emptyState.removeAttribute('hidden');
+            } else {
+              emptyState.setAttribute('hidden', '');
+            }
+          }
+        });
+      }
+    })();
+  </script>
+
+<script src="assets/js/app.js"></script>
+</body></html>

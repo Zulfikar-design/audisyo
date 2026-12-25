@@ -1,0 +1,233 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Masuk dan Daftar — Audisyo</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+<link rel="icon" href="assets/img/logo.png">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="masuk" class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col justify-between bg-surface text-on-surface px-gutter-md py-gutter-lg md:py-gutter-xl">
+
+    <!-- Top Minimal Bar -->
+    <div class="max-w-md w-full mx-auto flex items-center justify-between gap-gutter-md">
+      <a href="index.html" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+        <span>Kembali ke Beranda</span>
+      </a>
+    </div>
+
+    <!-- Centered Auth Card -->
+    <main class="max-w-md w-full mx-auto my-gutter-lg">
+      <div class="bg-surface-card text-on-surface-card rounded-xl border border-outline-subtle shadow-sm p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-lg">
+
+        <!-- Brand Logo & Heading -->
+        <div class="flex flex-col items-center text-center gap-gutter-sm">
+          <img src="assets/img/logo.png" alt="Logo Audisyo — Platform Informasi Pencari Bakat Indonesia" class="h-12 w-auto object-contain rounded-sm">
+          <h1 class="font-headline text-headline-md text-on-surface text-balance">Selamat Datang di Audisyo</h1>
+          <p class="font-body text-body-md text-on-surface-muted text-pretty">
+            Simpan audisi favorit dan pantau jadwal pendaftaran resmi dalam satu akun.
+          </p>
+        </div>
+
+        <!-- Mode Switcher Tabs: Masuk / Daftar -->
+        <div role="tablist" aria-label="Pilih Masuk atau Daftar" class="grid grid-cols-2 gap-gutter-xs p-gutter-xs rounded-full bg-surface border border-outline-subtle">
+          <button id="tab-masuk" type="button" role="tab" aria-selected="true" aria-controls="panel-masuk" class="min-h-10 rounded-full bg-primary text-on-primary font-body text-label-lg transition-colors duration-state-change">
+            <span>Masuk</span>
+          </button>
+          <button id="tab-daftar" type="button" role="tab" aria-selected="false" aria-controls="panel-daftar" class="min-h-10 rounded-full bg-transparent text-on-surface-muted hover:text-on-surface font-body text-label-lg transition-colors duration-state-change">
+            <span>Daftar</span>
+          </button>
+        </div>
+
+        <!-- Panel: Masuk -->
+        <section id="panel-masuk" role="tabpanel" aria-labelledby="tab-masuk" class="flex flex-col gap-gutter-md">
+          <form class="flex flex-col gap-gutter-md" onsubmit="return false;">
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-body text-label-sm text-on-surface-muted">Email atau Nomor HP</span>
+              <input type="text" autocomplete="username" placeholder="nama@email.com atau 08xxxxxxxxxx" class="w-full min-h-12 px-gutter-md rounded bg-surface border border-outline-subtle font-body text-body-md text-on-surface placeholder:text-on-surface-muted focus:border-primary focus:ring-2 focus:ring-primary-container">
+            </label>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <label for="login-password" class="font-body text-label-sm text-on-surface-muted">Kata Sandi</label>
+                <a href="#lupa-sandi" id="forgot-link" class="font-body text-label-sm text-primary hover:underline">Lupa kata sandi?</a>
+              </div>
+              <div class="flex items-center gap-gutter-sm w-full px-gutter-md min-h-12 rounded bg-surface border border-outline-subtle focus-within:border-primary focus-within:ring-2 focus-within:ring-primary-container">
+                <input id="login-password" type="password" autocomplete="current-password" placeholder="Masukkan kata sandi" class="w-full border-0 bg-transparent p-0 font-body text-body-md text-on-surface placeholder:text-on-surface-muted focus:ring-0">
+                <button type="button" data-toggle-password="login-password" aria-label="Tampilkan kata sandi" class="inline-flex items-center justify-center w-8 h-8 rounded-full text-on-surface-muted hover:text-primary">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">visibility</span>
+                </button>
+              </div>
+            </div>
+
+            <a href="profil.html" class="w-full min-h-12 inline-flex items-center justify-center px-gutter-lg rounded-full bg-primary text-on-primary font-body text-label-lg transition-colors duration-state-change hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <span>Masuk ke Akun</span>
+            </a>
+          </form>
+
+          <div class="flex items-center gap-gutter-md">
+            <div class="flex-1 h-px bg-outline-subtle"></div>
+            <span class="font-body text-label-sm text-on-surface-muted">atau</span>
+            <div class="flex-1 h-px bg-outline-subtle"></div>
+          </div>
+
+          <button type="button" class="w-full min-h-12 inline-flex items-center justify-center gap-gutter-sm px-gutter-lg rounded-full bg-surface-card text-on-surface border border-outline-subtle font-body text-label-lg hover:bg-surface-subtle transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] text-primary" aria-hidden="true">account_circle</span>
+            <span>Masuk dengan Google</span>
+          </button>
+        </section>
+
+        <!-- Panel: Daftar -->
+        <section id="panel-daftar" role="tabpanel" aria-labelledby="tab-daftar" hidden class="flex flex-col gap-gutter-md">
+          <form class="flex flex-col gap-gutter-md" onsubmit="return false;">
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-body text-label-sm text-on-surface-muted">Nama Lengkap</span>
+              <input type="text" autocomplete="name" placeholder="Nama sesuai identitas" class="w-full min-h-12 px-gutter-md rounded bg-surface border border-outline-subtle font-body text-body-md text-on-surface placeholder:text-on-surface-muted focus:border-primary focus:ring-2 focus:ring-primary-container">
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-body text-label-sm text-on-surface-muted">Email atau Nomor HP</span>
+              <input type="text" autocomplete="email" placeholder="nama@email.com atau 08xxxxxxxxxx" class="w-full min-h-12 px-gutter-md rounded bg-surface border border-outline-subtle font-body text-body-md text-on-surface placeholder:text-on-surface-muted focus:border-primary focus:ring-2 focus:ring-primary-container">
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-body text-label-sm text-on-surface-muted">Peran Akun</span>
+              <select class="w-full min-h-12 px-gutter-md rounded bg-surface border border-outline-subtle font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary-container">
+                <option value="talenta">Calon Talenta (Peserta Audisi)</option>
+                <option value="penyelenggara">Penyelenggara Audisi</option>
+              </select>
+            </label>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="register-password" class="font-body text-label-sm text-on-surface-muted">Kata Sandi</label>
+              <div class="flex items-center gap-gutter-sm w-full px-gutter-md min-h-12 rounded bg-surface border border-outline-subtle focus-within:border-primary focus-within:ring-2 focus-within:ring-primary-container">
+                <input id="register-password" type="password" autocomplete="new-password" placeholder="Minimal 8 karakter" class="w-full border-0 bg-transparent p-0 font-body text-body-md text-on-surface placeholder:text-on-surface-muted focus:ring-0">
+                <button type="button" data-toggle-password="register-password" aria-label="Tampilkan kata sandi" class="inline-flex items-center justify-center w-8 h-8 rounded-full text-on-surface-muted hover:text-primary">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">visibility</span>
+                </button>
+              </div>
+            </div>
+
+            <a id="daftar-submit-link" href="profil.html" class="w-full min-h-12 inline-flex items-center justify-center px-gutter-lg rounded-full bg-primary text-on-primary font-body text-label-lg transition-colors duration-state-change hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <span>Buat Akun Audisyo</span>
+            </a>
+          </form>
+
+          <div class="flex items-center gap-gutter-md">
+            <div class="flex-1 h-px bg-outline-subtle"></div>
+            <span class="font-body text-label-sm text-on-surface-muted">atau</span>
+            <div class="flex-1 h-px bg-outline-subtle"></div>
+          </div>
+
+          <button type="button" class="w-full min-h-12 inline-flex items-center justify-center gap-gutter-sm px-gutter-lg rounded-full bg-surface-card text-on-surface border border-outline-subtle font-body text-label-lg hover:bg-surface-subtle transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] text-primary" aria-hidden="true">account_circle</span>
+            <span>Daftar dengan Google</span>
+          </button>
+        </section>
+
+      </div>
+    </main>
+
+    <!-- Bottom Note -->
+    <footer class="max-w-md w-full mx-auto text-center flex flex-col gap-gutter-sm">
+      <nav aria-label="Navigasi cepat" class="flex flex-wrap items-center justify-center gap-gutter-md">
+        <a href="index.html" class="font-body text-label-sm text-primary hover:underline">Beranda</a>
+        <a href="kategori.html" class="font-body text-label-sm text-primary hover:underline">Kategori Audisi</a>
+        <a href="tutorial.html" class="font-body text-label-sm text-primary hover:underline">Tutorial</a>
+      </nav>
+      <p class="font-body text-label-sm text-on-surface-muted">
+        Audisyo — Platform Informasi Pencari Bakat Indonesia
+      </p>
+    </footer>
+
+  </div>
+
+  <script src="assets/js/data.js"></script>
+<script src="assets/js/pre.js"></script>
+<script>
+    (function () {
+      const tabMasuk = document.getElementById('tab-masuk');
+      const tabDaftar = document.getElementById('tab-daftar');
+      const panelMasuk = document.getElementById('panel-masuk');
+      const panelDaftar = document.getElementById('panel-daftar');
+
+      function switchMode(mode) {
+        if (mode === 'masuk') {
+          tabMasuk.setAttribute('aria-selected', 'true');
+          tabDaftar.setAttribute('aria-selected', 'false');
+          tabMasuk.classList.add('bg-primary', 'text-on-primary');
+          tabMasuk.classList.remove('bg-transparent', 'text-on-surface-muted');
+          tabDaftar.classList.remove('bg-primary', 'text-on-primary');
+          tabDaftar.classList.add('bg-transparent', 'text-on-surface-muted');
+          panelMasuk.removeAttribute('hidden');
+          panelDaftar.setAttribute('hidden', '');
+        } else {
+          tabDaftar.setAttribute('aria-selected', 'true');
+          tabMasuk.setAttribute('aria-selected', 'false');
+          tabDaftar.classList.add('bg-primary', 'text-on-primary');
+          tabDaftar.classList.remove('bg-transparent', 'text-on-surface-muted');
+          tabMasuk.classList.remove('bg-primary', 'text-on-primary');
+          tabMasuk.classList.add('bg-transparent', 'text-on-surface-muted');
+          panelDaftar.removeAttribute('hidden');
+          panelMasuk.setAttribute('hidden', '');
+        }
+      }
+
+      if (tabMasuk && tabDaftar) {
+        tabMasuk.addEventListener('click', function () { switchMode('masuk'); });
+        tabDaftar.addEventListener('click', function () { switchMode('daftar'); });
+      }
+
+      const roleSelect = panelDaftar ? panelDaftar.querySelector('select') : null;
+      const daftarSubmitLink = document.getElementById('daftar-submit-link');
+      if (roleSelect && daftarSubmitLink) {
+        roleSelect.addEventListener('change', function () {
+          daftarSubmitLink.setAttribute(
+            'href',
+            roleSelect.value === 'penyelenggara'
+              ? 'penyelenggara.html'
+              : 'profil.html'
+          );
+        });
+      }
+
+      document.querySelectorAll('[data-toggle-password]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const targetId = btn.getAttribute('data-toggle-password');
+          const input = document.getElementById(targetId);
+          const icon = btn.querySelector('.material-symbols-outlined');
+          if (!input) return;
+          if (input.type === 'password') {
+            input.type = 'text';
+            btn.setAttribute('aria-label', 'Sembunyikan kata sandi');
+            if (icon) icon.textContent = 'visibility_off';
+          } else {
+            input.type = 'password';
+            btn.setAttribute('aria-label', 'Tampilkan kata sandi');
+            if (icon) icon.textContent = 'visibility';
+          }
+        });
+      });
+    })();
+  </script>
+
+<script src="assets/js/app.js"></script>
+</body></html>

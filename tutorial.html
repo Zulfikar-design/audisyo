@@ -1,0 +1,424 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Audisyo — Tutorial Penggunaan Website</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+<link rel="icon" href="assets/img/logo.png">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="tutorial" class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-surface text-on-surface">
+
+    <!-- Navbar -->
+    <header class="sticky top-0 z-30 bg-surface-card border-b border-outline-subtle">
+      <div class="max-w-6xl mx-auto px-gutter-md md:px-gutter-lg py-gutter-sm md:py-gutter-md flex items-center justify-between gap-gutter-md">
+        <a href="index.html" class="flex items-center gap-gutter-sm shrink-0 rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <img src="assets/img/logo.png" alt="Logo Audisyo — Platform Informasi Pencari Bakat Indonesia" class="h-10 md:h-12 w-auto object-contain rounded-sm">
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="Navigasi utama" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="index.html" class="font-body text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change py-gutter-xs">Beranda</a>
+          <a href="kategori.html" class="font-body text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change py-gutter-xs">Kategori Audisi</a>
+          <a href="kategori.html" class="font-body text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change py-gutter-xs">Arsip</a>
+          <a href="tutorial.html" class="font-body text-label-lg text-primary border-b-2 border-primary py-gutter-xs">Tutorial</a>
+        </nav>
+
+        <!-- Desktop Auth Actions -->
+        <div class="hidden lg:flex items-center gap-gutter-sm shrink-0">
+          <a href="masuk.html" class="inline-flex items-center justify-center px-gutter-lg py-gutter-sm min-h-[40px] rounded-full bg-surface-card text-primary border border-outline-subtle font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span>Masuk</span>
+          </a>
+          <a href="masuk.html#daftar" class="inline-flex items-center justify-center px-gutter-lg py-gutter-sm min-h-[40px] rounded-full bg-primary text-on-primary font-body text-label-lg transition-colors duration-state-change ease-state-change hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span>Daftar</span>
+          </a>
+        </div>
+
+        <!-- Mobile Menu Toggle -->
+        <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu-panel" aria-label="Buka menu navigasi" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-subtle text-primary hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+        </button>
+      </div>
+
+      <!-- Mobile Menu Drawer -->
+      <div id="mobile-menu-panel" hidden class="lg:hidden border-t border-outline-subtle bg-surface-card px-gutter-md py-gutter-md">
+        <nav aria-label="Navigasi seluler" class="flex flex-col gap-gutter-sm mb-gutter-md">
+          <a href="index.html" class="px-gutter-md py-gutter-sm rounded text-on-surface hover:bg-surface-subtle font-body text-label-lg">Beranda</a>
+          <a href="kategori.html" class="px-gutter-md py-gutter-sm rounded text-on-surface hover:bg-surface-subtle font-body text-label-lg">Kategori Audisi</a>
+          <a href="kategori.html" class="px-gutter-md py-gutter-sm rounded text-on-surface hover:bg-surface-subtle font-body text-label-lg">Arsip</a>
+          <a href="tutorial.html" class="px-gutter-md py-gutter-sm rounded bg-primary-container text-on-primary-container font-body text-label-lg">Tutorial</a>
+        </nav>
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <a href="masuk.html" class="inline-flex items-center justify-center px-gutter-md py-gutter-sm min-h-[44px] rounded-full bg-surface-card text-primary border border-outline-subtle font-body text-label-lg">
+            <span>Masuk</span>
+          </a>
+          <a href="masuk.html#daftar" class="inline-flex items-center justify-center px-gutter-md py-gutter-sm min-h-[44px] rounded-full bg-primary text-on-primary font-body text-label-lg">
+            <span>Daftar</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="tutorial" class="flex-1">
+
+      <!-- Hero Section -->
+      <section class="pt-gutter-xl pb-gutter-xl md:pt-section md:pb-gutter-xl px-gutter-md md:px-gutter-lg">
+        <div class="max-w-6xl mx-auto">
+          <div class="bg-surface-card rounded-xl border border-outline-subtle p-gutter-lg md:p-gutter-xl shadow-sm flex flex-col items-center text-center gap-gutter-md">
+            <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-accent-container text-on-accent-container font-body text-label-sm">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">menu_book</span>
+              <span>Panduan Pengguna Audisyo</span>
+            </span>
+            <h1 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance max-w-3xl">Tutorial Penggunaan Website</h1>
+            <p class="font-body text-body-lg text-on-surface-muted max-w-prose text-pretty">Ikuti panduan langkah demi langkah berikut untuk mencari audisi lintas bidang, membuat akun peserta, dan memanfaatkan fitur platform Audisyo dengan mudah.</p>
+
+            <!-- Quick Jump Pills -->
+            <div class="flex flex-wrap items-center justify-center gap-gutter-sm pt-gutter-sm">
+              <a href="#cari-audisi" class="inline-flex items-center gap-gutter-xs px-gutter-md min-h-10 rounded-full bg-primary text-on-primary font-body text-label-lg hover:opacity-95 transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">search</span>
+                <span>1. Cari Audisi</span>
+              </a>
+              <a href="#buat-akun" class="inline-flex items-center gap-gutter-xs px-gutter-md min-h-10 rounded-full bg-surface border border-outline-subtle text-on-surface font-body text-label-lg hover:bg-surface-subtle transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px] text-primary" aria-hidden="true">person_add</span>
+                <span>2. Buat Akun</span>
+              </a>
+              <a href="#fitur-platform" class="inline-flex items-center gap-gutter-xs px-gutter-md min-h-10 rounded-full bg-surface border border-outline-subtle text-on-surface font-body text-label-lg hover:bg-surface-subtle transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px] text-primary" aria-hidden="true">auto_awesome</span>
+                <span>3. Fitur Platform</span>
+              </a>
+              <a href="#tanya-jawab" class="inline-flex items-center gap-gutter-xs px-gutter-md min-h-10 rounded-full bg-surface border border-outline-subtle text-on-surface font-body text-label-lg hover:bg-surface-subtle transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px] text-primary" aria-hidden="true">help</span>
+                <span>Tanya Jawab</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 1: Cara Mencari Audisi -->
+      <section id="cari-audisi" class="pb-gutter-xl md:pb-section px-gutter-md md:px-gutter-lg">
+        <div class="max-w-6xl mx-auto flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-headline-md md:text-headline-lg text-on-surface">1. Cara Mencari Audisi</h2>
+            <p class="font-body text-body-md text-on-surface-muted max-w-prose text-pretty">Temukan audisi dan lomba yang sesuai dengan bidang bakat, lokasi, dan batas waktu pendaftaran Anda dalam empat langkah.</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <!-- Step 1 -->
+            <article class="flex flex-col h-full bg-surface-card rounded-xl border border-outline-subtle p-gutter-lg shadow-sm gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="w-11 h-11 rounded-full bg-primary-container text-primary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined" aria-hidden="true">category</span>
+                </span>
+                <span class="px-gutter-sm py-gutter-xs rounded-full bg-accent-container text-on-accent-container font-body text-label-sm">Langkah 1</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-on-surface">Pilih Bidang Bakat</h3>
+              <p class="font-body text-body-md text-on-surface-muted text-pretty">Buka Beranda atau Kategori Audisi, lalu pilih dari 6 kategori utama: Musik, Akting, Modeling, Dance, Keagamaan, atau Olahraga. Untuk Musik, Anda dapat memilih subkategori spesifik.</p>
+            </article>
+
+            <!-- Step 2 -->
+            <article class="flex flex-col h-full bg-surface-card rounded-xl border border-outline-subtle p-gutter-lg shadow-sm gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="w-11 h-11 rounded-full bg-primary-container text-primary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined" aria-hidden="true">filter_alt</span>
+                </span>
+                <span class="px-gutter-sm py-gutter-xs rounded-full bg-accent-container text-on-accent-container font-body text-label-sm">Langkah 2</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-on-surface">Gunakan Pencarian &amp; Filter</h3>
+              <p class="font-body text-body-md text-on-surface-muted text-pretty">Ketik nama acara atau penyelenggara di kolom pencarian. Saring hasil berdasarkan Lokasi (Online atau kota terpilih), Batas Pendaftaran, dan Status (Buka, Periode berlalu, atau Ditutup).</p>
+            </article>
+
+            <!-- Step 3 -->
+            <article class="flex flex-col h-full bg-surface-card rounded-xl border border-outline-subtle p-gutter-lg shadow-sm gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="w-11 h-11 rounded-full bg-primary-container text-primary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined" aria-hidden="true">fact_check</span>
+                </span>
+                <span class="px-gutter-sm py-gutter-xs rounded-full bg-accent-container text-on-accent-container font-body text-label-sm">Langkah 3</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-on-surface">Periksa Detail &amp; Syarat</h3>
+              <p class="font-body text-body-md text-on-surface-muted text-pretty">Klik kartu audisi untuk membaca syarat usia, ketentuan peserta, biaya pendaftaran, catatan jalur online/tatap muka, serta label Sumber publik.</p>
+            </article>
+
+            <!-- Step 4 -->
+            <article class="flex flex-col h-full bg-surface-card rounded-xl border border-outline-subtle p-gutter-lg shadow-sm gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="w-11 h-11 rounded-full bg-primary-container text-primary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span>
+                </span>
+                <span class="px-gutter-sm py-gutter-xs rounded-full bg-accent-container text-on-accent-container font-body text-label-sm">Langkah 4</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-on-surface">Daftar di Situs Resmi</h3>
+              <p class="font-body text-body-md text-on-surface-muted text-pretty">Tekan tombol &#34;Daftar di Situs Resmi&#34; pada halaman Detail Audisi untuk langsung menuju portal resmi penyelenggara. Selalu konfirmasikan jadwal terbaru ke penyelenggara.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2: Cara Membuat Akun -->
+      <section id="buat-akun" class="pb-gutter-xl md:pb-section px-gutter-md md:px-gutter-lg">
+        <div class="max-w-6xl mx-auto">
+          <div class="bg-surface-card rounded-xl border border-outline-subtle p-gutter-lg md:p-gutter-xl shadow-sm flex flex-col gap-gutter-lg">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <h2 class="font-headline text-headline-md md:text-headline-lg text-on-surface">2. Cara Membuat Akun</h2>
+                <p class="font-body text-body-md text-on-surface-muted max-w-prose text-pretty">Buat akun gratis agar Anda bisa menyimpan audisi favorit dan menerima pengingat audisi baru sesuai minat.</p>
+              </div>
+              <a href="masuk.html#daftar" class="self-start md:self-auto inline-flex items-center justify-center gap-gutter-xs px-gutter-lg min-h-10 rounded-full bg-primary text-on-primary font-body text-label-lg hover:opacity-95 transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">person_add</span>
+                <span>Buka Halaman Daftar</span>
+              </a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+              <div class="flex flex-col h-full bg-surface rounded-lg border border-outline-subtle p-gutter-lg gap-gutter-sm">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-[20px]" aria-hidden="true">login</span>
+                  </span>
+                  <span class="font-body text-label-sm text-primary">Langkah 1</span>
+                </div>
+                <h3 class="font-headline text-headline-sm text-on-surface">Pilih Tab Daftar</h3>
+                <p class="font-body text-body-md text-on-surface-muted text-pretty">Klik tombol &#34;Daftar&#34; pada bilah navigasi atas untuk membuka halaman Masuk &amp; Daftar, lalu pastikan tab Daftar dalam keadaan aktif.</p>
+              </div>
+
+              <div class="flex flex-col h-full bg-surface rounded-lg border border-outline-subtle p-gutter-lg gap-gutter-sm">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-[20px]" aria-hidden="true">badge</span>
+                  </span>
+                  <span class="font-body text-label-sm text-primary">Langkah 2</span>
+                </div>
+                <h3 class="font-headline text-headline-sm text-on-surface">Pilih Peran &amp; Isi Data</h3>
+                <p class="font-body text-body-md text-on-surface-muted text-pretty">Pilih peran sebagai Peserta (pencari bakat) atau Penyelenggara, kemudian isi nama lengkap, alamat email aktif, dan kata sandi akun Anda.</p>
+              </div>
+
+              <div class="flex flex-col h-full bg-surface rounded-lg border border-outline-subtle p-gutter-lg gap-gutter-sm">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-[20px]" aria-hidden="true">account_circle</span>
+                  </span>
+                  <span class="font-body text-label-sm text-primary">Langkah 3</span>
+                </div>
+                <h3 class="font-headline text-headline-sm text-on-surface">Lengkapi Profil &amp; Minat</h3>
+                <p class="font-body text-body-md text-on-surface-muted text-pretty">Masuk ke Profil Peserta untuk melengkapi data diri dan memilih bidang minat agar rekomendasi audisi tampil lebih tepat sasaran.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 3: Memakai Fitur Platform -->
+      <section id="fitur-platform" class="pb-gutter-xl md:pb-section px-gutter-md md:px-gutter-lg">
+        <div class="max-w-6xl mx-auto flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-headline-md md:text-headline-lg text-on-surface">3. Memakai Fitur Platform</h2>
+            <p class="font-body text-body-md text-on-surface-muted max-w-prose text-pretty">Manfaatkan fitur-fitur Audisyo berikut agar tidak ketinggalan jadwal audisi maupun pengumuman terbaru.</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+            <!-- Feature 1: Bookmark -->
+            <article class="flex flex-col h-full bg-surface-card rounded-xl border border-outline-subtle p-gutter-lg shadow-sm gap-gutter-md">
+              <div class="flex items-start gap-gutter-md">
+                <span class="w-11 h-11 rounded-full bg-accent-container text-on-accent-container flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined" aria-hidden="true">bookmark</span>
+                </span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-headline text-headline-sm text-on-surface">Simpan Audisi (Bookmark)</h3>
+                  <p class="font-body text-body-md text-on-surface-muted text-pretty">Tekan ikon bookmark di pojok kanan atas kartu audisi atau pada halaman Detail Audisi. Semua audisi tersimpan dapat dilihat kembali di halaman Profil Peserta.</p>
+                </div>
+              </div>
+            </article>
+
+            <!-- Feature 2: Notifikasi Minat & Beri Tahu Saya -->
+            <article class="flex flex-col h-full bg-surface-card rounded-xl border border-outline-subtle p-gutter-lg shadow-sm gap-gutter-md">
+              <div class="flex items-start gap-gutter-md">
+                <span class="w-11 h-11 rounded-full bg-primary-container text-primary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined" aria-hidden="true">notifications_active</span>
+                </span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-headline text-headline-sm text-on-surface">Notifikasi Minat &amp; Pengingat Kategori</h3>
+                  <p class="font-body text-body-md text-on-surface-muted text-pretty">Aktifkan notifikasi email dan sistem di Profil Peserta sesuai minat kategori Anda. Jika sebuah kategori belum memiliki audisi aktif, klik tombol &#34;Beri tahu saya&#34; untuk menerima pengingat.</p>
+                </div>
+              </div>
+            </article>
+
+            <!-- Feature 3: Arsip & Status Audisi -->
+            <article class="flex flex-col h-full bg-surface-card rounded-xl border border-outline-subtle p-gutter-lg shadow-sm gap-gutter-md">
+              <div class="flex items-start gap-gutter-md">
+                <span class="w-11 h-11 rounded-full bg-primary-container text-primary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined" aria-hidden="true">inventory_2</span>
+                </span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-headline text-headline-sm text-on-surface">Pantau Arsip &amp; Status Pendaftaran</h3>
+                  <p class="font-body text-body-md text-on-surface-muted text-pretty">Gunakan filter status di halaman Kategori Audisi untuk melihat audisi berstatus Buka, Periode berlalu, maupun Ditutup sebagai referensi jadwal dan persyaratan musim berikutnya.</p>
+                </div>
+              </div>
+            </article>
+
+            <!-- Feature 4: Panel Penyelenggara -->
+            <article class="flex flex-col h-full bg-surface-card rounded-xl border border-outline-subtle p-gutter-lg shadow-sm gap-gutter-md">
+              <div class="flex items-start gap-gutter-md">
+                <span class="w-11 h-11 rounded-full bg-accent-container text-on-accent-container flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined" aria-hidden="true">campaign</span>
+                </span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-headline text-headline-sm text-on-surface">Pengajuan oleh Penyelenggara</h3>
+                  <p class="font-body text-body-md text-on-surface-muted text-pretty">Penyelenggara acara dapat menggunakan Panel Penyelenggara untuk mengirimkan informasi audisi resmi lintas bidang, lengkap dengan tautan pendaftaran asli dan batas waktu.</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 4: Tanya Jawab (FAQ) -->
+      <section id="tanya-jawab" class="pb-gutter-xl md:pb-section px-gutter-md md:px-gutter-lg">
+        <div class="max-w-4xl mx-auto flex flex-col gap-gutter-lg">
+          <div class="text-center flex flex-col items-center gap-gutter-xs">
+            <h2 class="font-headline text-headline-md md:text-headline-lg text-on-surface">Pertanyaan yang Sering Diajukan</h2>
+            <p class="font-body text-body-md text-on-surface-muted max-w-prose text-pretty">Jawaban ringkas seputar penggunaan platform Audisyo.</p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-md">
+            <!-- FAQ 1 -->
+            <div class="bg-surface-card rounded-xl border border-outline-subtle overflow-hidden">
+              <button type="button" aria-expanded="true" aria-controls="faq-panel-1" class="faq-toggle w-full flex items-center justify-between gap-gutter-md p-gutter-lg text-left hover:bg-surface-subtle transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span class="font-headline text-headline-sm text-on-surface">Apakah Audisyo memungut biaya untuk mencari informasi audisi?</span>
+                <span class="faq-icon material-symbols-outlined text-primary shrink-0" aria-hidden="true">expand_less</span>
+              </button>
+              <div id="faq-panel-1" class="px-gutter-lg pb-gutter-lg">
+                <p class="font-body text-body-md text-on-surface-muted text-pretty">Tidak. Seluruh informasi audisi, fitur pencarian, pembuatan akun peserta, dan bookmark di Audisyo dapat digunakan secara gratis. Informasi biaya pendaftaran audisi masing-masing acara tercantum sesuai keterangan resmi penyelenggara.</p>
+              </div>
+            </div>
+
+            <!-- FAQ 2 -->
+            <div class="bg-surface-card rounded-xl border border-outline-subtle overflow-hidden">
+              <button type="button" aria-expanded="false" aria-controls="faq-panel-2" class="faq-toggle w-full flex items-center justify-between gap-gutter-md p-gutter-lg text-left hover:bg-surface-subtle transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span class="font-headline text-headline-sm text-on-surface">Apakah pendaftaran peserta dilakukan langsung di dalam Audisyo?</span>
+                <span class="faq-icon material-symbols-outlined text-primary shrink-0" aria-hidden="true">expand_more</span>
+              </button>
+              <div id="faq-panel-2" hidden class="px-gutter-lg pb-gutter-lg">
+                <p class="font-body text-body-md text-on-surface-muted text-pretty">Audisyo adalah platform informasi pencari bakat. Ketika Anda menekan tombol &#34;Daftar di Situs Resmi&#34; pada halaman Detail Audisi, Anda akan diarahkan ke portal resmi milik penyelenggara acara tersebut.</p>
+              </div>
+            </div>
+
+            <!-- FAQ 3 -->
+            <div class="bg-surface-card rounded-xl border border-outline-subtle overflow-hidden">
+              <button type="button" aria-expanded="false" aria-controls="faq-panel-3" class="faq-toggle w-full flex items-center justify-between gap-gutter-md p-gutter-lg text-left hover:bg-surface-subtle transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span class="font-headline text-headline-sm text-on-surface">Bagaimana jika kategori bakat saya belum memiliki audisi yang dibuka?</span>
+                <span class="faq-icon material-symbols-outlined text-primary shrink-0" aria-hidden="true">expand_more</span>
+              </button>
+              <div id="faq-panel-3" hidden class="px-gutter-lg pb-gutter-lg">
+                <p class="font-body text-body-md text-on-surface-muted text-pretty">Pada tampilan kategori yang masih kosong, Anda dapat menekan tombol &#34;Beri tahu saya&#34; atau mengaktifkan minat kategori tersebut di halaman Profil Peserta agar mendapat pemberitahuan saat ada audisi baru yang terverifikasi.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bottom CTA -->
+      <section class="pb-section px-gutter-md md:px-gutter-lg">
+        <div class="max-w-6xl mx-auto">
+          <div class="bg-surface-card rounded-xl border border-outline-subtle p-gutter-lg md:p-gutter-xl shadow-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 class="font-headline text-headline-md text-on-surface">Siap Menemukan Panggungmu?</h2>
+              <p class="font-body text-body-md text-on-surface-muted max-w-prose text-pretty">Mulai telusuri audisi yang sedang dibuka atau buat akun untuk menyimpan daftar audisi pilihanmu.</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-sm shrink-0">
+              <a href="index.html" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg min-h-11 rounded-full bg-primary text-on-primary font-body text-label-lg hover:opacity-95 transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">explore</span>
+                <span>Jelajahi Audisi</span>
+              </a>
+              <a href="masuk.html#daftar" class="inline-flex items-center justify-center px-gutter-lg min-h-11 rounded-full bg-surface-card text-primary border border-outline-subtle font-body text-label-lg hover:bg-primary-container transition-colors duration-state-change">
+                <span>Buat Akun</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer id="tentang" class="bg-surface-card border-t border-outline-subtle py-gutter-xl px-gutter-md md:px-gutter-lg">
+      <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-md">
+          <img src="assets/img/logo.png" alt="Logo Audisyo" class="h-10 w-auto object-contain rounded-sm">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-headline text-headline-sm text-on-surface">Audisyo</span>
+            <span class="font-body text-body-md text-on-surface-muted">Platform Informasi Pencari Bakat Indonesia • Sumber publik per 24 Desember 2026</span>
+          </div>
+        </div>
+        <nav aria-label="Navigasi footer" class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="index.html" class="font-body text-body-md text-on-surface-muted hover:text-primary">Beranda</a>
+          <a href="kategori.html" class="font-body text-body-md text-on-surface-muted hover:text-primary">Kategori Audisi</a>
+          <a href="kategori.html" class="font-body text-body-md text-on-surface-muted hover:text-primary">Arsip</a>
+          <a href="tutorial.html" class="font-body text-body-md text-primary">Tutorial</a>
+        </nav>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="assets/js/data.js"></script>
+<script src="assets/js/pre.js"></script>
+<script>
+    (function () {
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenuPanel = document.getElementById('mobile-menu-panel');
+      if (mobileMenuBtn && mobileMenuPanel) {
+        mobileMenuBtn.addEventListener('click', function () {
+          const isHidden = mobileMenuPanel.hasAttribute('hidden');
+          if (isHidden) {
+            mobileMenuPanel.removeAttribute('hidden');
+            mobileMenuBtn.setAttribute('aria-expanded', 'true');
+          } else {
+            mobileMenuPanel.setAttribute('hidden', '');
+            mobileMenuBtn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      const faqToggles = document.querySelectorAll('.faq-toggle');
+      faqToggles.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const panelId = btn.getAttribute('aria-controls');
+          const panel = panelId ? document.getElementById(panelId) : null;
+          const icon = btn.querySelector('.faq-icon');
+          const expanded = btn.getAttribute('aria-expanded') === 'true';
+          btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+          if (panel) {
+            if (expanded) {
+              panel.setAttribute('hidden', '');
+            } else {
+              panel.removeAttribute('hidden');
+            }
+          }
+          if (icon) {
+            icon.textContent = expanded ? 'expand_more' : 'expand_less';
+          }
+        });
+      });
+    })();
+  </script>
+
+<script src="assets/js/app.js"></script>
+</body></html>

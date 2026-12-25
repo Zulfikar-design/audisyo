@@ -1,0 +1,562 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Database Audisi Musik Indonesia (2026–2027) — Kategori Audisi</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+<link rel="icon" href="assets/img/logo.png">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="kategori" class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-surface text-on-surface">
+
+    <!-- Top Navigation -->
+    <header class="sticky top-0 z-30 bg-surface-card border-b border-outline-subtle">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg py-gutter-sm md:py-gutter-md flex items-center justify-between gap-gutter-md">
+        <a href="index.html" class="flex items-center gap-gutter-sm shrink-0 rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <img src="assets/img/logo.png" alt="Logo Audisyo" class="h-10 md:h-12 w-auto object-contain rounded-sm">
+        </a>
+
+        <nav aria-label="Navigasi utama" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="index.html" class="font-body text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change py-gutter-xs">Beranda</a>
+          <a href="kategori.html" class="font-body text-label-lg text-primary border-b-2 border-primary py-gutter-xs">Kategori Audisi</a>
+          <a href="kategori.html#arsip-berlalu" class="font-body text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change py-gutter-xs">Arsip</a>
+          <a href="tutorial.html" class="font-body text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change py-gutter-xs">Tutorial</a>
+        </nav>
+
+        <div class="hidden lg:flex items-center gap-gutter-sm shrink-0">
+          <a href="masuk.html" class="inline-flex items-center justify-center px-gutter-lg min-h-10 rounded-full bg-surface-card text-primary border border-outline-subtle font-body text-label-lg hover:bg-primary-container transition-colors duration-state-change">
+            <span>Masuk</span>
+          </a>
+          <a href="masuk.html#daftar" class="inline-flex items-center justify-center px-gutter-lg min-h-10 rounded-full bg-primary text-on-primary font-body text-label-lg hover:opacity-95 transition-opacity duration-state-change">
+            <span>Daftar</span>
+          </a>
+        </div>
+
+        <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu-panel" aria-label="Buka menu navigasi" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-subtle text-primary hover:bg-primary-container">
+          <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+        </button>
+      </div>
+
+      <div id="mobile-menu-panel" hidden class="lg:hidden border-t border-outline-subtle bg-surface-card px-gutter-md py-gutter-md">
+        <nav aria-label="Navigasi seluler" class="flex flex-col gap-gutter-sm mb-gutter-md">
+          <a href="index.html" class="px-gutter-md py-gutter-sm rounded text-on-surface hover:bg-surface-subtle font-body text-label-lg">Beranda</a>
+          <a href="kategori.html" class="px-gutter-md py-gutter-sm rounded bg-primary-container text-on-primary-container font-body text-label-lg">Kategori Audisi</a>
+          <a href="kategori.html#arsip-berlalu" class="px-gutter-md py-gutter-sm rounded text-on-surface hover:bg-surface-subtle font-body text-label-lg">Arsip</a>
+          <a href="tutorial.html" class="px-gutter-md py-gutter-sm rounded text-on-surface hover:bg-surface-subtle font-body text-label-lg">Tutorial</a>
+        </nav>
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <a href="masuk.html" class="inline-flex items-center justify-center px-gutter-md min-h-11 rounded-full bg-surface-card text-primary border border-outline-subtle font-body text-label-lg">
+            <span>Masuk</span>
+          </a>
+          <a href="masuk.html#daftar" class="inline-flex items-center justify-center px-gutter-md min-h-11 rounded-full bg-primary text-on-primary font-body text-label-lg">
+            <span>Daftar</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="kategori-audisi" class="flex-1">
+
+      <!-- Section Header & Status Filter -->
+      <section class="pt-gutter-xl pb-gutter-lg md:pt-section md:pb-gutter-xl px-gutter-md md:px-gutter-lg border-b border-outline-subtle bg-surface-card">
+        <div class="max-w-7xl mx-auto flex flex-col gap-gutter-lg">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-accent-container text-on-accent-container font-body text-label-sm">
+                  <span class="w-1.5 h-1.5 rounded-full bg-on-accent-container" aria-hidden="true"></span>
+                  <span>Per 24 Desember 2026</span>
+                </span>
+                <span class="font-body text-label-sm text-on-surface-muted">Database Audisi Musik Indonesia (Periode 2026–2027)</span>
+              </div>
+              <h1 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">Kategori Audisi</h1>
+              <p class="font-body text-body-lg text-on-surface-muted max-w-prose text-pretty">Direktori poster audisi musik nasional dan regional yang dikurasi berdasarkan status pendaftaran resmi.</p>
+            </div>
+
+            <!-- Status Filter Tabs -->
+            <div role="tablist" aria-label="Filter status audisi" class="flex flex-wrap items-center gap-gutter-sm">
+              <button type="button" role="tab" aria-selected="true" data-status-filter="all" class="status-tab inline-flex items-center gap-gutter-xs px-gutter-md min-h-10 rounded-full bg-primary text-on-primary font-body text-label-lg transition-colors duration-state-change">
+                <span>Semua</span>
+                <span class="text-label-sm tabular-nums opacity-90">(14)</span>
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-status-filter="aktif" class="status-tab inline-flex items-center gap-gutter-xs px-gutter-md min-h-10 rounded-full bg-surface border border-outline-subtle text-on-surface hover:border-primary font-body text-label-lg transition-colors duration-state-change">
+                <span>Pendaftaran Aktif</span>
+                <span class="text-label-sm tabular-nums text-primary">(6)</span>
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-status-filter="berlalu" class="status-tab inline-flex items-center gap-gutter-xs px-gutter-md min-h-10 rounded-full bg-surface border border-outline-subtle text-on-surface hover:border-primary font-body text-label-lg transition-colors duration-state-change">
+                <span>Periode Berlalu</span>
+                <span class="text-label-sm tabular-nums text-on-surface-muted">(8)</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Priority Section: Pendaftaran Aktif -->
+      <section id="pendaftaran-aktif" class="py-gutter-xl md:py-section px-gutter-md md:px-gutter-lg">
+        <div class="max-w-7xl mx-auto flex flex-col gap-gutter-lg">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm border-b border-outline-subtle pb-gutter-md">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="w-2.5 h-2.5 rounded-full bg-primary shrink-0" aria-hidden="true"></span>
+              <h2 class="font-headline text-headline-md md:text-headline-lg text-on-surface">Pendaftaran Aktif</h2>
+            </div>
+            <span class="font-body text-label-sm text-primary tabular-nums">6 Program Prioritas</span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+
+            <!-- 1. JKT48 Generasi ke-15 -->
+            <article class="flex flex-col h-full bg-surface-card rounded-xl border border-outline-subtle shadow-sm overflow-hidden hover:border-primary transition-colors duration-state-change">
+              <div class="relative aspect-[3/4] bg-surface-subtle overflow-hidden">
+                <img src="assets/img/poster-jkt48-tegak.webp" alt="Visual pengumuman resmi audisi JKT48 Generasi ke-15" class="w-full h-full object-cover object-center">
+                <div class="absolute inset-x-0 bottom-0 bg-surface-card/95 border-t border-outline-subtle px-gutter-md py-gutter-sm">
+                  <span class="font-body text-label-sm text-on-surface-subtle">Pengumuman resmi audisi JKT48 Gen 15</span>
+                </div>
+                <span class="absolute top-3 left-3 inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-status-open-bg text-on-status-open-bg font-body text-label-sm">
+                  <span class="w-1.5 h-1.5 rounded-full bg-on-status-open-bg" aria-hidden="true"></span>
+                  <span>Pendaftaran Aktif</span>
+                </span>
+              </div>
+              <div class="flex flex-col flex-1 p-gutter-lg gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-body text-label-sm text-primary">Idol group (vokal &amp; tari)</span>
+                  <h3 class="font-headline text-headline-sm text-on-surface">JKT48 Generasi ke-15</h3>
+                  <p class="font-body text-body-md text-on-surface-muted">JKT48 Operation Team</p>
+                </div>
+                <dl class="flex flex-col gap-gutter-xs mt-auto pt-gutter-sm border-t border-outline-subtle">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <dt class="font-body text-label-sm text-on-surface-muted">Lokasi</dt>
+                    <dd class="font-body text-body-md text-on-surface text-right">Jakarta &amp; online</dd>
+                  </div>
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <dt class="font-body text-label-sm text-on-surface-muted">Deadline</dt>
+                    <dd class="font-body text-label-lg text-primary tabular-nums text-right">3 Jan 2027</dd>
+                  </div>
+                </dl>
+                <a href="detail.html#jkt48-generasi-ke-15" class="w-full min-h-10 inline-flex items-center justify-center gap-gutter-xs px-gutter-md rounded-full bg-primary text-on-primary font-body text-label-lg hover:opacity-95 transition-opacity duration-state-change">
+                  <span>Detail / Daftar</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- 2. Bintang Pantura 2026 -->
+            <article class="flex flex-col h-full bg-surface-card rounded-xl border border-outline-subtle shadow-sm overflow-hidden hover:border-primary transition-colors duration-state-change">
+              <div class="relative aspect-[3/4] bg-surface-subtle overflow-hidden">
+                <img src="assets/img/poster-bintang-pantura.webp" alt="Visual audisi Bintang Pantura 2026" class="w-full h-full object-cover object-center">
+                <div class="absolute inset-x-0 bottom-0 bg-surface-card/95 border-t border-outline-subtle px-gutter-md py-gutter-sm">
+                  <span class="font-body text-label-sm text-on-surface-subtle">Liputan/visual audisi Bintang Pantura 2026</span>
+                </div>
+                <span class="absolute top-3 left-3 inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-status-open-bg text-on-status-open-bg font-body text-label-sm">
+                  <span class="w-1.5 h-1.5 rounded-full bg-on-status-open-bg" aria-hidden="true"></span>
+                  <span>Pendaftaran Aktif</span>
+                </span>
+              </div>
+              <div class="flex flex-col flex-1 p-gutter-lg gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-body text-label-sm text-primary">Dangdut (solo/duo/trio)</span>
+                  <h3 class="font-headline text-headline-sm text-on-surface">Bintang Pantura 2026</h3>
+                  <p class="font-body text-body-md text-on-surface-muted">Indosiar</p>
+                </div>
+                <dl class="flex flex-col gap-gutter-xs mt-auto pt-gutter-sm border-t border-outline-subtle">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <dt class="font-body text-label-sm text-on-surface-muted">Lokasi</dt>
+                    <dd class="font-body text-body-md text-on-surface text-right">Nasional &amp; kota terpilih</dd>
+                  </div>
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <dt class="font-body text-label-sm text-on-surface-muted">Deadline</dt>
+                    <dd class="font-body text-label-lg text-primary tabular-nums text-right">9 Jan 2027</dd>
+                  </div>
+                </dl>
+                <a href="detail.html#bintang-pantura-2026" class="w-full min-h-10 inline-flex items-center justify-center gap-gutter-xs px-gutter-md rounded-full bg-primary text-on-primary font-body text-label-lg hover:opacity-95 transition-opacity duration-state-change">
+                  <span>Detail / Daftar</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- 3. The Icon Indonesia Season 2 -->
+            <article class="flex flex-col h-full bg-surface-card rounded-xl border border-outline-subtle shadow-sm overflow-hidden hover:border-primary transition-colors duration-state-change">
+              <div class="relative aspect-[3/4] bg-surface-subtle overflow-hidden">
+                <img src="assets/img/poster-the-icon-tegak.webp" alt="Poster resmi The Icon Indonesia Season 2 SCTV — Soloist usia 14-25 tahun gratis" class="w-full h-full object-cover object-center">
+                <span class="absolute top-3 left-3 inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-status-open-bg text-on-status-open-bg font-body text-label-sm">
+                  <span class="w-1.5 h-1.5 rounded-full bg-on-status-open-bg" aria-hidden="true"></span>
+                  <span>Pendaftaran Aktif</span>
+                </span>
+              </div>
+              <div class="flex flex-col flex-1 p-gutter-lg gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-body text-label-sm text-primary">Vokal solo pop</span>
+                  <h3 class="font-headline text-headline-sm text-on-surface">The Icon Indonesia Season 2</h3>
+                  <p class="font-body text-body-md text-on-surface-muted">SCTV</p>
+                </div>
+                <dl class="flex flex-col gap-gutter-xs mt-auto pt-gutter-sm border-t border-outline-subtle">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <dt class="font-body text-label-sm text-on-surface-muted">Lokasi</dt>
+                    <dd class="font-body text-body-md text-on-surface text-right">Medan, Bandung, Manado, Jakarta &amp; online</dd>
+                  </div>
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <dt class="font-body text-label-sm text-on-surface-muted">Deadline</dt>
+                    <dd class="font-body text-label-lg text-primary tabular-nums text-right">31 Des 2026</dd>
+                  </div>
+                </dl>
+                <a href="detail.html#the-icon-indonesia-season-2" class="w-full min-h-10 inline-flex items-center justify-center gap-gutter-xs px-gutter-md rounded-full bg-primary text-on-primary font-body text-label-lg hover:opacity-95 transition-opacity duration-state-change">
+                  <span>Detail / Daftar</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- 4. Kontes HipDut 2026 -->
+            <article class="flex flex-col h-full bg-surface-card rounded-xl border border-outline-subtle shadow-sm overflow-hidden hover:border-primary transition-colors duration-state-change">
+              <div class="relative aspect-[3/4] bg-surface-subtle overflow-hidden flex items-center justify-center">
+                <img src="assets/img/poster-hipdut.webp" alt="Poster Kontes HipDut 2026 Trans TV x detikcom" class="w-full h-full object-cover object-center">
+                <span class="absolute top-3 left-3 inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-status-open-bg text-on-status-open-bg font-body text-label-sm">
+                  <span class="w-1.5 h-1.5 rounded-full bg-on-status-open-bg" aria-hidden="true"></span>
+                  <span>Pendaftaran Aktif</span>
+                </span>
+              </div>
+              <div class="flex flex-col flex-1 p-gutter-lg gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-body text-label-sm text-primary">Vokal semua genre &amp; hipdut</span>
+                  <h3 class="font-headline text-headline-sm text-on-surface">Kontes HipDut 2026</h3>
+                  <p class="font-body text-body-md text-on-surface-muted">Trans TV x detikcom</p>
+                </div>
+                <dl class="flex flex-col gap-gutter-xs mt-auto pt-gutter-sm border-t border-outline-subtle">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <dt class="font-body text-label-sm text-on-surface-muted">Lokasi</dt>
+                    <dd class="font-body text-body-md text-on-surface text-right">Nasional (online)</dd>
+                  </div>
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <dt class="font-body text-label-sm text-on-surface-muted">Deadline</dt>
+                    <dd class="font-body text-label-lg text-primary tabular-nums text-right">28 Feb 2027</dd>
+                  </div>
+                </dl>
+                <a href="detail.html#kontes-hipdut-2026" class="w-full min-h-10 inline-flex items-center justify-center gap-gutter-xs px-gutter-md rounded-full bg-primary text-on-primary font-body text-label-lg hover:opacity-95 transition-opacity duration-state-change">
+                  <span>Detail / Daftar</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- 5. Idola Cilik 2027 -->
+            <article class="flex flex-col h-full bg-surface-card rounded-xl border border-outline-subtle shadow-sm overflow-hidden hover:border-primary transition-colors duration-state-change">
+              <div class="relative aspect-[3/4] bg-surface-subtle overflow-hidden">
+                <img src="assets/img/poster-idola-cilik.webp" alt="Visual audisi Idola Cilik 2027 GTV &amp; RCTI+" class="w-full h-full object-cover object-center">
+                <div class="absolute inset-x-0 bottom-0 bg-surface-card/95 border-t border-outline-subtle px-gutter-md py-gutter-sm">
+                  <span class="font-body text-label-sm text-on-surface-subtle">Slot Banner Resmi RCTI+/HOT+</span>
+                </div>
+                <span class="absolute top-3 left-3 inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-status-open-bg text-on-status-open-bg font-body text-label-sm">
+                  <span class="w-1.5 h-1.5 rounded-full bg-on-status-open-bg" aria-hidden="true"></span>
+                  <span>Pendaftaran Aktif</span>
+                </span>
+              </div>
+              <div class="flex flex-col flex-1 p-gutter-lg gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-body text-label-sm text-primary">Vokal solo anak</span>
+                  <h3 class="font-headline text-headline-sm text-on-surface">Idola Cilik 2027</h3>
+                  <p class="font-body text-body-md text-on-surface-muted">GTV, RCTI+/MNC Group</p>
+                </div>
+                <dl class="flex flex-col gap-gutter-xs mt-auto pt-gutter-sm border-t border-outline-subtle">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <dt class="font-body text-label-sm text-on-surface-muted">Lokasi</dt>
+                    <dd class="font-body text-body-md text-on-surface text-right">Nasional (online)</dd>
+                  </div>
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <dt class="font-body text-label-sm text-on-surface-muted">Deadline</dt>
+                    <dd class="font-body text-label-lg text-primary tabular-nums text-right">1 Jan 2027</dd>
+                  </div>
+                </dl>
+                <a href="detail.html#idola-cilik-2027" class="w-full min-h-10 inline-flex items-center justify-center gap-gutter-xs px-gutter-md rounded-full bg-primary text-on-primary font-body text-label-lg hover:opacity-95 transition-opacity duration-state-change">
+                  <span>Detail / Daftar</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- 6. Kontes Dangdut Indonesia (KDI) 2027 -->
+            <article class="flex flex-col h-full bg-surface-card rounded-xl border border-outline-subtle shadow-sm overflow-hidden hover:border-primary transition-colors duration-state-change">
+              <div class="relative aspect-[3/4] bg-surface-subtle overflow-hidden">
+                <img src="assets/img/poster-kdi.webp" alt="Visual audisi Kontes Dangdut Indonesia (KDI) 2027 MNCTV &amp; RCTI+" class="w-full h-full object-cover object-center">
+                <div class="absolute inset-x-0 bottom-0 bg-surface-card/95 border-t border-outline-subtle px-gutter-md py-gutter-sm">
+                  <span class="font-body text-label-sm text-on-surface-subtle">Slot Banner Resmi RCTI+/HOT+</span>
+                </div>
+                <span class="absolute top-3 left-3 inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-status-open-bg text-on-status-open-bg font-body text-label-sm">
+                  <span class="w-1.5 h-1.5 rounded-full bg-on-status-open-bg" aria-hidden="true"></span>
+                  <span>Pendaftaran Aktif</span>
+                </span>
+              </div>
+              <div class="flex flex-col flex-1 p-gutter-lg gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-body text-label-sm text-primary">Vokal dangdut</span>
+                  <h3 class="font-headline text-headline-sm text-on-surface">Kontes Dangdut Indonesia (KDI) 2027</h3>
+                  <p class="font-body text-body-md text-on-surface-muted">MNCTV &amp; RCTI+</p>
+                </div>
+                <dl class="flex flex-col gap-gutter-xs mt-auto pt-gutter-sm border-t border-outline-subtle">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <dt class="font-body text-label-sm text-on-surface-muted">Lokasi</dt>
+                    <dd class="font-body text-body-md text-on-surface text-right">Nasional (online)</dd>
+                  </div>
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <dt class="font-body text-label-sm text-on-surface-muted">Deadline</dt>
+                    <dd class="font-body text-label-lg text-primary tabular-nums text-right">16 Jan 2027</dd>
+                  </div>
+                </dl>
+                <a href="detail.html#kontes-dangdut-indonesia-kdi-2027" class="w-full min-h-10 inline-flex items-center justify-center gap-gutter-xs px-gutter-md rounded-full bg-primary text-on-primary font-body text-label-lg hover:opacity-95 transition-opacity duration-state-change">
+                  <span>Detail / Daftar</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Archive Section: Periode Berlalu -->
+      <section id="arsip-berlalu" class="pb-section px-gutter-md md:px-gutter-lg">
+        <div class="max-w-7xl mx-auto flex flex-col gap-gutter-lg">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm border-b border-outline-subtle pb-gutter-md">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="w-2.5 h-2.5 rounded-full bg-on-surface-muted shrink-0" aria-hidden="true"></span>
+              <h2 class="font-headline text-headline-md md:text-headline-lg text-on-surface">Arsip — Periode Berlalu</h2>
+            </div>
+            <span class="font-body text-label-sm text-on-surface-muted tabular-nums">8 Program Arsip</span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+
+            <!-- A1. Musikal Nada-Nada Cinta Rossa 2027 -->
+            <article class="flex flex-col h-full bg-surface-card rounded-xl border border-outline-subtle shadow-sm overflow-hidden">
+              <div class="relative aspect-[3/4] bg-surface-subtle overflow-hidden">
+                <img src="assets/img/poster-rossa.webp" alt="Poster Musikal Nada-Nada Cinta Rossa" class="w-full h-full object-cover object-center">
+                <span class="absolute top-3 left-3 inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-surface-subtle text-on-surface-subtle border border-outline-subtle font-body text-label-sm">Periode Berlalu</span>
+              </div>
+              <div class="flex flex-col flex-1 p-gutter-md gap-gutter-sm">
+                <span class="font-body text-label-sm text-on-surface-muted">Teater musikal</span>
+                <h3 class="font-headline text-headline-sm text-on-surface text-balance">Musikal Nada-Nada Cinta Rossa 2027</h3>
+                <p class="font-body text-body-md text-on-surface-muted">Inspire Production Hub • Jakarta</p>
+                <p class="font-body text-label-sm text-on-surface-muted mt-auto pt-gutter-sm border-t border-outline-subtle tabular-nums">Daftar tutup: 10 Des 2026</p>
+                <a href="detail.html#musikal-nada-nada-cinta-rossa-2027" class="w-full min-h-10 inline-flex items-center justify-center px-gutter-md rounded-full bg-surface-card border border-outline-subtle text-primary font-body text-label-lg hover:bg-primary-container transition-colors duration-state-change">
+                  <span>Detail / Daftar</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- A2. SSF School Soundclash Vol. 3 / Sorak Sorai Fest -->
+            <article class="flex flex-col h-full bg-surface-card rounded-xl border border-outline-subtle shadow-sm overflow-hidden">
+              <div class="relative aspect-[3/4] bg-surface-subtle overflow-hidden">
+                <img src="assets/img/poster-ssf.webp" alt="Poster SSF Sorak Sorai Fest Vol. 3 TMII" class="w-full h-full object-cover object-center">
+                <span class="absolute top-3 left-3 inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-surface-subtle text-on-surface-subtle border border-outline-subtle font-body text-label-sm">Periode Berlalu</span>
+              </div>
+              <div class="flex flex-col flex-1 p-gutter-md gap-gutter-sm">
+                <span class="font-body text-label-sm text-on-surface-muted">Band pelajar &amp; festival</span>
+                <h3 class="font-headline text-headline-sm text-on-surface text-balance">SSF School Soundclash Vol. 3 / Sorak Sorai Fest</h3>
+                <p class="font-body text-body-md text-on-surface-muted">Gebyar Komunikasi / TMII • Jakarta</p>
+                <p class="font-body text-label-sm text-on-surface-muted mt-auto pt-gutter-sm border-t border-outline-subtle tabular-nums">Festival TMII: 31 Des 2026–2 Jan 2027</p>
+                <a href="detail.html#ssf-school-soundclash-vol-3" class="w-full min-h-10 inline-flex items-center justify-center px-gutter-md rounded-full bg-surface-card border border-outline-subtle text-primary font-body text-label-lg hover:bg-primary-container transition-colors duration-state-change">
+                  <span>Detail / Daftar</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- A3. Unjuk Kabisa – West Java Festival 2026 -->
+            <article class="flex flex-col h-full bg-surface-card rounded-xl border border-outline-subtle shadow-sm overflow-hidden">
+              <div class="relative aspect-[3/4] bg-surface-subtle overflow-hidden">
+                <img src="assets/img/poster-wjf.webp" alt="Poster West Java Festival 2026 Kabupaten Bogor" class="w-full h-full object-cover object-center">
+                <span class="absolute top-3 left-3 inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-surface-subtle text-on-surface-subtle border border-outline-subtle font-body text-label-sm">Periode Berlalu</span>
+              </div>
+              <div class="flex flex-col flex-1 p-gutter-md gap-gutter-sm">
+                <span class="font-body text-label-sm text-on-surface-muted">Seni &amp; musik daerah</span>
+                <h3 class="font-headline text-headline-sm text-on-surface">Unjuk Kabisa – West Java Festival 2026</h3>
+                <p class="font-body text-body-md text-on-surface-muted">Pemprov Jawa Barat • Kab. Bogor</p>
+                <p class="font-body text-label-sm text-on-surface-muted mt-auto pt-gutter-sm border-t border-outline-subtle tabular-nums">5–6 Des 2026</p>
+                <a href="detail.html#unjuk-kabisa-west-java-festival-2026" class="w-full min-h-10 inline-flex items-center justify-center px-gutter-md rounded-full bg-surface-card border border-outline-subtle text-primary font-body text-label-lg hover:bg-primary-container transition-colors duration-state-change">
+                  <span>Detail / Daftar</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- A4. Bintang Radio Indonesia 2026 – Purwokerto -->
+            <article class="flex flex-col h-full bg-surface-card rounded-xl border border-outline-subtle shadow-sm overflow-hidden">
+              <div class="relative aspect-[3/4] bg-surface-subtle overflow-hidden">
+                <img src="assets/img/poster-bintang-radio.webp" alt="Poster Bintang Radio Indonesia 2026 RRI Purwokerto" class="w-full h-full object-cover object-center">
+                <span class="absolute top-3 left-3 inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-surface-subtle text-on-surface-subtle border border-outline-subtle font-body text-label-sm">Periode Berlalu</span>
+              </div>
+              <div class="flex flex-col flex-1 p-gutter-md gap-gutter-sm">
+                <span class="font-body text-label-sm text-on-surface-muted">Vokal solo pop</span>
+                <h3 class="font-headline text-headline-sm text-on-surface">Bintang Radio Indonesia 2026 – Purwokerto</h3>
+                <p class="font-body text-body-md text-on-surface-muted">RRI Purwokerto • Purwokerto</p>
+                <p class="font-body text-label-sm text-on-surface-muted mt-auto pt-gutter-sm border-t border-outline-subtle tabular-nums">3–30 Agu 2026</p>
+                <a href="detail.html#bintang-radio-indonesia-2026-purwokerto" class="w-full min-h-10 inline-flex items-center justify-center px-gutter-md rounded-full bg-surface-card border border-outline-subtle text-primary font-body text-label-lg hover:bg-primary-container transition-colors duration-state-change">
+                  <span>Detail / Daftar</span>
+                </a>
+              </div>
+            </article>
+<article class="flex flex-col h-full bg-surface-card rounded-xl border border-outline-subtle shadow-sm overflow-hidden">
+              <div class="relative aspect-[3/4] bg-surface-subtle overflow-hidden">
+                <img src="assets/img/keyboard.webp" alt="" class="w-full h-full object-cover object-center">
+                <span class="absolute top-3 left-3 inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-surface-subtle text-on-surface-subtle border border-outline-subtle font-body text-label-sm">Periode Berlalu</span>
+              </div>
+              <div class="flex flex-col flex-1 p-gutter-md gap-gutter-sm">
+                <span class="font-body text-label-sm text-on-surface-muted">Band, min. 3 personel</span>
+                <h3 class="font-headline text-headline-sm text-on-surface text-balance">Medan Festival Music 2027</h3>
+                <p class="font-body text-body-md text-on-surface-muted">Mantra Production • Medan, Sumatera Utara</p>
+                <p class="font-body text-label-sm text-on-surface-muted mt-auto pt-gutter-sm border-t border-outline-subtle tabular-nums">10 Nov – 7 Des 2026</p>
+                <a href="detail.html#medan-festival-music-2027" class="w-full min-h-10 inline-flex items-center justify-center px-gutter-md rounded-full bg-surface-card border border-outline-subtle text-primary font-body text-label-lg hover:bg-primary-container transition-colors duration-state-change">
+                  <span>Detail / Daftar</span>
+                </a>
+              </div>
+            </article>
+<article class="flex flex-col h-full bg-surface-card rounded-xl border border-outline-subtle shadow-sm overflow-hidden">
+              <div class="relative aspect-[3/4] bg-surface-subtle overflow-hidden">
+                <img src="assets/img/melodi.webp" alt="" class="w-full h-full object-cover object-center">
+                <span class="absolute top-3 left-3 inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-surface-subtle text-on-surface-subtle border border-outline-subtle font-body text-label-sm">Periode Berlalu</span>
+              </div>
+              <div class="flex flex-col flex-1 p-gutter-md gap-gutter-sm">
+                <span class="font-body text-label-sm text-on-surface-muted">Idol Group, 12-22 tahun</span>
+                <h3 class="font-headline text-headline-sm text-on-surface text-balance">KAWAII LAB. Indonesia Audition 2026</h3>
+                <p class="font-body text-body-md text-on-surface-muted">POPS Music dan ASOBISYSTEM Co., Ltd. • Nasional online</p>
+                <p class="font-body text-label-sm text-on-surface-muted mt-auto pt-gutter-sm border-t border-outline-subtle tabular-nums">28 Jul – 31 Okt 2026</p>
+                <a href="detail.html#kawaii-lab-indonesia-audition-2026" class="w-full min-h-10 inline-flex items-center justify-center px-gutter-md rounded-full bg-surface-card border border-outline-subtle text-primary font-body text-label-lg hover:bg-primary-container transition-colors duration-state-change">
+                  <span>Detail / Daftar</span>
+                </a>
+              </div>
+            </article>
+<article class="flex flex-col h-full bg-surface-card rounded-xl border border-outline-subtle shadow-sm overflow-hidden">
+              <div class="relative aspect-[3/4] bg-surface-subtle overflow-hidden">
+                <img src="assets/img/vokal.webp" alt="" class="w-full h-full object-cover object-center">
+                <span class="absolute top-3 left-3 inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-surface-subtle text-on-surface-subtle border border-outline-subtle font-body text-label-sm">Periode Berlalu</span>
+              </div>
+              <div class="flex flex-col flex-1 p-gutter-md gap-gutter-sm">
+                <span class="font-body text-label-sm text-on-surface-muted">Paduan Suara, 16-23 tahun</span>
+                <h3 class="font-headline text-headline-sm text-on-surface text-balance">Gita Bahana Nusantara 2026 - Tangerang</h3>
+                <p class="font-body text-body-md text-on-surface-muted">Disbudpar Kota Tangerang • Kota Tangerang, Banten</p>
+                <p class="font-body text-label-sm text-on-surface-muted mt-auto pt-gutter-sm border-t border-outline-subtle tabular-nums">25 Jun 2026</p>
+                <a href="detail.html#gita-bahana-nusantara-2026-tangerang" class="w-full min-h-10 inline-flex items-center justify-center px-gutter-md rounded-full bg-surface-card border border-outline-subtle text-primary font-body text-label-lg hover:bg-primary-container transition-colors duration-state-change">
+                  <span>Detail / Daftar</span>
+                </a>
+              </div>
+            </article>
+<article class="flex flex-col h-full bg-surface-card rounded-xl border border-outline-subtle shadow-sm overflow-hidden">
+              <div class="relative aspect-[3/4] bg-surface-subtle overflow-hidden">
+                <img src="assets/img/piringan.webp" alt="" class="w-full h-full object-cover object-center">
+                <span class="absolute top-3 left-3 inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-surface-subtle text-on-surface-subtle border border-outline-subtle font-body text-label-sm">Periode Berlalu</span>
+              </div>
+              <div class="flex flex-col flex-1 p-gutter-md gap-gutter-sm">
+                <span class="font-body text-label-sm text-on-surface-muted">Dangdut</span>
+                <h3 class="font-headline text-headline-sm text-on-surface text-balance">KDI &amp; DMD Panggung Rezeki - Klaten</h3>
+                <p class="font-body text-body-md text-on-surface-muted">MNCTV • Klaten, Jawa Tengah</p>
+                <p class="font-body text-label-sm text-on-surface-muted mt-auto pt-gutter-sm border-t border-outline-subtle tabular-nums">25 Jul 2026</p>
+                <a href="detail.html#kdi-dmd-panggung-rezeki-klaten" class="w-full min-h-10 inline-flex items-center justify-center px-gutter-md rounded-full bg-surface-card border border-outline-subtle text-primary font-body text-label-lg hover:bg-primary-container transition-colors duration-state-change">
+                  <span>Detail / Daftar</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- A5. Medan Festival Music 2027 -->
+
+            <!-- A6. KAWAII LAB. Indonesia 2026 -->
+
+            <!-- A7. Gita Bahana Nusantara 2026 – Tangerang -->
+
+            <!-- A8. KDI & DMD Panggung Rezeki – Klaten -->
+
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-surface-card border-t border-outline-subtle py-gutter-xl px-gutter-md md:px-gutter-lg">
+      <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-md">
+          <img src="assets/img/logo.png" alt="Logo Audisyo" class="h-10 w-auto object-contain rounded-sm">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-headline text-headline-sm text-on-surface">Audisyo — Database Audisi Musik Indonesia (2026–2027)</span>
+            <span class="font-body text-body-md text-on-surface-muted">Sumber publik terkurasi • Per 24 Desember 2026</span>
+          </div>
+        </div>
+        <nav aria-label="Navigasi footer" class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="index.html" class="font-body text-body-md text-on-surface-muted hover:text-primary">Beranda</a>
+          <a href="kategori.html" class="font-body text-body-md text-primary">Kategori Audisi</a>
+          <a href="tutorial.html" class="font-body text-body-md text-on-surface-muted hover:text-primary">Tutorial</a>
+        </nav>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="assets/js/data.js"></script>
+<script src="assets/js/pre.js"></script>
+<script>
+    (function () {
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenuPanel = document.getElementById('mobile-menu-panel');
+      if (mobileMenuBtn && mobileMenuPanel) {
+        mobileMenuBtn.addEventListener('click', function () {
+          const isHidden = mobileMenuPanel.hasAttribute('hidden');
+          if (isHidden) {
+            mobileMenuPanel.removeAttribute('hidden');
+            mobileMenuBtn.setAttribute('aria-expanded', 'true');
+          } else {
+            mobileMenuPanel.setAttribute('hidden', '');
+            mobileMenuBtn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      const tabs = document.querySelectorAll('.status-tab');
+      const activeSection = document.getElementById('pendaftaran-aktif');
+      const archiveSection = document.getElementById('arsip-berlalu');
+
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          const filter = tab.getAttribute('data-status-filter');
+          tabs.forEach(function (t) {
+            const selected = t === tab;
+            t.setAttribute('aria-selected', selected ? 'true' : 'false');
+            if (selected) {
+              t.classList.add('bg-primary', 'text-on-primary');
+              t.classList.remove('bg-surface', 'border', 'border-outline-subtle', 'text-on-surface');
+            } else {
+              t.classList.remove('bg-primary', 'text-on-primary');
+              t.classList.add('bg-surface', 'border', 'border-outline-subtle', 'text-on-surface');
+            }
+          });
+
+          if (filter === 'all') {
+            activeSection.removeAttribute('hidden');
+            archiveSection.removeAttribute('hidden');
+          } else if (filter === 'aktif') {
+            activeSection.removeAttribute('hidden');
+            archiveSection.setAttribute('hidden', '');
+          } else if (filter === 'berlalu') {
+            activeSection.setAttribute('hidden', '');
+            archiveSection.removeAttribute('hidden');
+          }
+        });
+      });
+    })();
+  </script>
+
+<iframe data-snapdom-internal aria-hidden="true" style="position: absolute; left: -9999px; top: 0px; width: 0px; height: 0px; border: 0px; visibility: hidden; pointer-events: none;"></iframe><iframe data-snapdom-internal aria-hidden="true" style="position: absolute; left: -9999px; top: 0px; width: 0px; height: 0px; border: 0px; visibility: hidden; pointer-events: none;"></iframe><script src="assets/js/app.js"></script>
+</body></html>

@@ -1,0 +1,317 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Audisyo — Panel Penyelenggara</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+<link rel="icon" href="assets/img/logo.png">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="penyelenggara" class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-surface text-on-surface">
+
+    <!-- Navbar -->
+    <header class="sticky top-0 z-30 bg-surface-card border-b border-outline-subtle">
+      <div class="max-w-6xl mx-auto px-gutter-md md:px-gutter-lg py-gutter-sm md:py-gutter-md flex items-center justify-between gap-gutter-md">
+        <a href="index.html" class="flex items-center gap-gutter-sm shrink-0 rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <img src="assets/img/logo.png" alt="Logo Audisyo — Platform Informasi Pencari Bakat Indonesia" class="h-10 md:h-12 w-auto object-contain rounded-sm">
+        </a>
+
+        <nav aria-label="Navigasi utama" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="index.html" class="font-body text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change py-gutter-xs">Beranda</a>
+          <a href="kategori.html" class="font-body text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change py-gutter-xs">Kategori Audisi</a>
+          <a href="penyelenggara.html" class="font-body text-label-lg text-primary border-b-2 border-primary py-gutter-xs">Panel Penyelenggara</a>
+          <a href="admin.html" class="font-body text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change py-gutter-xs">Panel Admin</a>
+        </nav>
+
+        <div class="hidden lg:flex items-center gap-gutter-sm shrink-0">
+          <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-accent-container text-on-accent-container font-body text-label-sm">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">campaign</span>
+            <span>Akun Penyelenggara</span>
+          </span>
+        </div>
+
+        <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu-panel" aria-label="Buka menu navigasi" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-subtle text-primary hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+        </button>
+      </div>
+
+      <div id="mobile-menu-panel" hidden class="lg:hidden border-t border-outline-subtle bg-surface-card px-gutter-md py-gutter-md">
+        <nav aria-label="Navigasi seluler" class="flex flex-col gap-gutter-sm">
+          <a href="index.html" class="px-gutter-md py-gutter-sm rounded text-on-surface hover:bg-surface-subtle font-body text-label-lg">Beranda</a>
+          <a href="kategori.html" class="px-gutter-md py-gutter-sm rounded text-on-surface hover:bg-surface-subtle font-body text-label-lg">Kategori Audisi</a>
+          <a href="penyelenggara.html" class="px-gutter-md py-gutter-sm rounded bg-primary-container text-on-primary-container font-body text-label-lg">Panel Penyelenggara</a>
+          <a href="admin.html" class="px-gutter-md py-gutter-sm rounded text-on-surface hover:bg-surface-subtle font-body text-label-lg">Panel Admin</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="pengajuan-audisi" class="flex-1 py-gutter-xl px-gutter-md md:px-gutter-lg">
+      <div class="max-w-6xl mx-auto flex flex-col gap-gutter-xl">
+
+        <!-- Page Header -->
+        <section class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="inline-flex items-center gap-gutter-xs self-start px-gutter-md py-gutter-xs rounded-full bg-primary-container text-on-primary-container font-body text-label-sm">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">verified_user</span>
+              <span>Portal Penyelenggara Resmi</span>
+            </span>
+            <h1 class="font-display text-display-lg-mobile md:text-headline-lg text-on-surface">Panel Penyelenggara Audisi</h1>
+            <p class="font-body text-body-lg text-on-surface-muted max-w-2xl">
+              Ajukan dan kelola informasi audisi atau lomba lintas bidang agar tampil terverifikasi di Audisyo dengan tautan pendaftaran resmi.
+            </p>
+          </div>
+        </section>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+          <!-- Left: Form Pengajuan Audisi Lintas Bidang -->
+          <section class="lg:col-span-7 bg-surface-card rounded-xl border border-outline-subtle p-gutter-lg md:p-gutter-xl shadow-sm flex flex-col gap-gutter-lg">
+            <div>
+              <h2 class="font-headline text-headline-md text-on-surface">Ajukan Program Audisi</h2>
+              <p class="font-body text-body-md text-on-surface-muted">Pilih satu atau lebih dari enam kategori utama lintas bidang.</p>
+            </div>
+
+            <form id="organizer-form" class="flex flex-col gap-gutter-md" onsubmit="return false;">
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-body text-label-sm text-on-surface-muted">Nama Program Audisi / Lomba</span>
+                <input id="org-title" type="text" placeholder="Contoh: The Icon Indonesia Season 2" class="w-full min-h-12 px-gutter-md rounded bg-surface border border-outline-subtle font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary-container">
+              </label>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-body text-label-sm text-on-surface-muted">Penyelenggara Resmi</span>
+                  <input id="org-name" type="text" placeholder="Contoh: SCTV" class="w-full min-h-12 px-gutter-md rounded bg-surface border border-outline-subtle font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary-container">
+                </label>
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-body text-label-sm text-on-surface-muted">Status Pendaftaran</span>
+                  <select class="w-full min-h-12 px-gutter-md rounded bg-surface border border-outline-subtle font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary-container">
+                    <option value="Buka">Buka</option>
+                    <option value="Ditutup">Ditutup</option>
+                    <option value="Periode berlalu">Periode berlalu</option>
+                  </select>
+                </label>
+              </div>
+
+              <!-- 6 Main Categories Selector -->
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="font-body text-label-sm text-on-surface-muted">Kategori Utama (6 Bidang)</span>
+                <div class="grid grid-cols-2 sm:grid-cols-3 gap-gutter-sm">
+                  <button type="button" aria-pressed="true" data-org-cat="Musik" class="org-cat-btn flex items-center gap-gutter-xs px-gutter-md min-h-11 rounded-full bg-primary text-on-primary font-body text-label-lg transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">music_note</span>
+                    <span>Musik</span>
+                  </button>
+                  <button type="button" aria-pressed="false" data-org-cat="Akting" class="org-cat-btn flex items-center gap-gutter-xs px-gutter-md min-h-11 rounded-full bg-surface border border-outline-subtle text-on-surface hover:bg-surface-subtle font-body text-label-lg transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">theater_comedy</span>
+                    <span>Akting</span>
+                  </button>
+                  <button type="button" aria-pressed="false" data-org-cat="Modeling" class="org-cat-btn flex items-center gap-gutter-xs px-gutter-md min-h-11 rounded-full bg-surface border border-outline-subtle text-on-surface hover:bg-surface-subtle font-body text-label-lg transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">checkroom</span>
+                    <span>Modeling</span>
+                  </button>
+                  <button type="button" aria-pressed="false" data-org-cat="Dance" class="org-cat-btn flex items-center gap-gutter-xs px-gutter-md min-h-11 rounded-full bg-surface border border-outline-subtle text-on-surface hover:bg-surface-subtle font-body text-label-lg transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">directions_run</span>
+                    <span>Dance</span>
+                  </button>
+                  <button type="button" aria-pressed="false" data-org-cat="Keagamaan" class="org-cat-btn flex items-center gap-gutter-xs px-gutter-md min-h-11 rounded-full bg-surface border border-outline-subtle text-on-surface hover:bg-surface-subtle font-body text-label-lg transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">menu_book</span>
+                    <span>Keagamaan</span>
+                  </button>
+                  <button type="button" aria-pressed="false" data-org-cat="Olahraga" class="org-cat-btn flex items-center gap-gutter-xs px-gutter-md min-h-11 rounded-full bg-surface border border-outline-subtle text-on-surface hover:bg-surface-subtle font-body text-label-lg transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">sports_soccer</span>
+                    <span>Olahraga</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Subkategori Musik (shown when Musik active) -->
+              <div id="org-musik-subcat" class="bg-surface rounded-lg border border-outline-subtle p-gutter-md flex flex-col gap-gutter-sm">
+                <span class="font-body text-label-sm text-on-surface-muted">Subkategori Musik</span>
+                <div class="flex flex-wrap gap-gutter-sm">
+                  <button type="button" aria-pressed="true" class="org-subcat-btn px-gutter-md py-gutter-xs min-h-10 rounded-full bg-primary-container text-on-primary-container font-body text-label-sm">Vokal</button>
+                  <button type="button" aria-pressed="false" class="org-subcat-btn px-gutter-md py-gutter-xs min-h-10 rounded-full bg-surface-card border border-outline-subtle text-on-surface font-body text-label-sm">Dangdut</button>
+                  <button type="button" aria-pressed="false" class="org-subcat-btn px-gutter-md py-gutter-xs min-h-10 rounded-full bg-surface-card border border-outline-subtle text-on-surface font-body text-label-sm">Idol Group</button>
+                  <button type="button" aria-pressed="false" class="org-subcat-btn px-gutter-md py-gutter-xs min-h-10 rounded-full bg-surface-card border border-outline-subtle text-on-surface font-body text-label-sm">Band</button>
+                  <button type="button" aria-pressed="false" class="org-subcat-btn px-gutter-md py-gutter-xs min-h-10 rounded-full bg-surface-card border border-outline-subtle text-on-surface font-body text-label-sm">Teater Musikal</button>
+                  <button type="button" aria-pressed="false" class="org-subcat-btn px-gutter-md py-gutter-xs min-h-10 rounded-full bg-surface-card border border-outline-subtle text-on-surface font-body text-label-sm">Paduan Suara</button>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-body text-label-sm text-on-surface-muted">Lokasi / Jalur</span>
+                  <input type="text" placeholder="Online nasional / Jakarta" class="w-full min-h-12 px-gutter-md rounded bg-surface border border-outline-subtle font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary-container">
+                </label>
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-body text-label-sm text-on-surface-muted">Batas Pendaftaran</span>
+                  <input type="text" placeholder="Contoh: 31 Des 2026" class="w-full min-h-12 px-gutter-md rounded bg-surface border border-outline-subtle font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary-container">
+                </label>
+              </div>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-body text-label-sm text-on-surface-muted">Tautan Pendaftaran Resmi</span>
+                <input type="url" placeholder="https://..." class="w-full min-h-12 px-gutter-md rounded bg-surface border border-outline-subtle font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary-container">
+              </label>
+
+              <div class="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-sm">
+                <p id="org-submit-feedback" hidden class="font-body text-label-sm text-primary">
+                  Draf pengajuan audisi siap ditinjau oleh Admin Audisyo.
+                </p>
+                <button id="org-submit-btn" type="submit" class="ml-auto inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm min-h-12 rounded-full bg-primary text-on-primary font-body text-label-lg hover:opacity-95">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">send</span>
+                  <span>Kirim untuk Verifikasi</span>
+                </button>
+              </div>
+            </form>
+          </section>
+
+          <!-- Right: Program Terpublikasi (Data Publik Terdaftar) -->
+          <aside class="lg:col-span-5 flex flex-col gap-gutter-lg">
+            <section class="bg-surface-card rounded-xl border border-outline-subtle p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                <h2 class="font-headline text-headline-sm text-on-surface">Program Terdaftar</h2>
+                <span class="shrink-0 whitespace-nowrap px-gutter-sm py-gutter-xs rounded-full bg-status-public-bg text-on-status-public-bg font-body text-label-sm">Sumber publik</span>
+              </div>
+
+              <div class="flex flex-col gap-gutter-md">
+                <div class="p-gutter-md rounded-lg bg-surface border border-outline-subtle flex flex-col gap-gutter-xs">
+                  <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                    <h3 class="font-headline text-headline-sm text-on-surface">The Icon Indonesia Season 2</h3>
+                    <span class="shrink-0 whitespace-nowrap px-gutter-sm py-gutter-xs rounded-full bg-status-open-bg text-on-status-open-bg font-body text-label-sm">Buka</span>
+                  </div>
+                  <p class="font-body text-body-md text-on-surface-muted">SCTV • Musik (Vokal)</p>
+                  <p class="font-body text-label-sm text-primary tabular-nums">Batas: 31 Des 2026</p>
+                </div>
+
+                <div class="p-gutter-md rounded-lg bg-surface border border-outline-subtle flex flex-col gap-gutter-xs">
+                  <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                    <h3 class="font-headline text-headline-sm text-on-surface">JKT48 Generasi ke-15</h3>
+                    <span class="shrink-0 whitespace-nowrap px-gutter-sm py-gutter-xs rounded-full bg-status-open-bg text-on-status-open-bg font-body text-label-sm">Buka</span>
+                  </div>
+                  <p class="font-body text-body-md text-on-surface-muted">JKT48 Operation Team • Musik (Idol Group), Dance</p>
+                  <p class="font-body text-label-sm text-primary tabular-nums">Batas: 3 Jan 2027</p>
+                </div>
+
+                <div class="p-gutter-md rounded-lg bg-surface border border-outline-subtle flex flex-col gap-gutter-xs">
+                  <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                    <h3 class="font-headline text-headline-sm text-on-surface">Musikal Nada-Nada Cinta Rossa 2027</h3>
+                    <span class="shrink-0 whitespace-nowrap px-gutter-sm py-gutter-xs rounded-full bg-surface-subtle text-on-surface-subtle font-body text-label-sm">Ditutup</span>
+                  </div>
+                  <p class="font-body text-body-md text-on-surface-muted">Inspire Production Hub • Musik (Teater Musikal), Akting, Dance</p>
+                  <p class="font-body text-label-sm text-on-surface-muted tabular-nums">Periode: 30 Nov – 10 Des 2026</p>
+                </div>
+              </div>
+            </section>
+          </aside>
+
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-surface-card border-t border-outline-subtle py-gutter-xl px-gutter-md md:px-gutter-lg mt-auto">
+      <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-md">
+          <img src="assets/img/logo.png" alt="Logo Audisyo" class="h-10 w-auto object-contain rounded-sm">
+          <div>
+            <p class="font-headline text-headline-sm text-on-surface">Audisyo</p>
+            <p class="font-body text-body-md text-on-surface-muted">Platform Informasi Pencari Bakat Indonesia • Sumber publik per 24 Desember 2026</p>
+          </div>
+        </div>
+        <nav aria-label="Navigasi footer" class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="index.html" class="font-body text-body-md text-on-surface-muted hover:text-primary">Beranda</a>
+          <a href="kategori.html" class="font-body text-body-md text-on-surface-muted hover:text-primary">Kategori Audisi</a>
+          <a href="penyelenggara.html" class="font-body text-body-md text-on-surface-muted hover:text-primary">Panel Penyelenggara</a>
+          <a href="admin.html" class="font-body text-body-md text-on-surface-muted hover:text-primary">Panel Admin</a>
+        </nav>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="assets/js/data.js"></script>
+<script src="assets/js/pre.js"></script>
+<script>
+    (function () {
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenuPanel = document.getElementById('mobile-menu-panel');
+      if (mobileMenuBtn && mobileMenuPanel) {
+        mobileMenuBtn.addEventListener('click', function () {
+          const isHidden = mobileMenuPanel.hasAttribute('hidden');
+          if (isHidden) {
+            mobileMenuPanel.removeAttribute('hidden');
+            mobileMenuBtn.setAttribute('aria-expanded', 'true');
+          } else {
+            mobileMenuPanel.setAttribute('hidden', '');
+            mobileMenuBtn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      const musikSubcatBox = document.getElementById('org-musik-subcat');
+      document.querySelectorAll('.org-cat-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const pressed = btn.getAttribute('aria-pressed') === 'true';
+          if (pressed) {
+            btn.setAttribute('aria-pressed', 'false');
+            btn.classList.remove('bg-primary', 'text-on-primary');
+            btn.classList.add('bg-surface', 'border', 'border-outline-subtle', 'text-on-surface', 'hover:bg-surface-subtle');
+          } else {
+            btn.setAttribute('aria-pressed', 'true');
+            btn.classList.add('bg-primary', 'text-on-primary');
+            btn.classList.remove('bg-surface', 'border', 'border-outline-subtle', 'text-on-surface', 'hover:bg-surface-subtle');
+          }
+          const musikBtn = document.querySelector('.org-cat-btn[data-org-cat="Musik"]');
+          if (musikSubcatBox && musikBtn) {
+            if (musikBtn.getAttribute('aria-pressed') === 'true') {
+              musikSubcatBox.removeAttribute('hidden');
+            } else {
+              musikSubcatBox.setAttribute('hidden', '');
+            }
+          }
+        });
+      });
+
+      document.querySelectorAll('.org-subcat-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const pressed = btn.getAttribute('aria-pressed') === 'true';
+          if (pressed) {
+            btn.setAttribute('aria-pressed', 'false');
+            btn.classList.remove('bg-primary-container', 'text-on-primary-container');
+            btn.classList.add('bg-surface-card', 'border', 'border-outline-subtle', 'text-on-surface');
+          } else {
+            btn.setAttribute('aria-pressed', 'true');
+            btn.classList.add('bg-primary-container', 'text-on-primary-container');
+            btn.classList.remove('bg-surface-card', 'border', 'border-outline-subtle', 'text-on-surface');
+          }
+        });
+      });
+
+      const orgSubmitBtn = document.getElementById('org-submit-btn');
+      const orgSubmitFeedback = document.getElementById('org-submit-feedback');
+      if (orgSubmitBtn && orgSubmitFeedback) {
+        orgSubmitBtn.addEventListener('click', function () {
+          orgSubmitFeedback.removeAttribute('hidden');
+        });
+      }
+    })();
+  </script>
+
+<script src="assets/js/app.js"></script>
+</body></html>

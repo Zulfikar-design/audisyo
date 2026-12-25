@@ -1,0 +1,383 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Audisyo — Detail Audisi: The Icon Indonesia Season 2</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+<link rel="icon" href="assets/img/logo.png">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="detail" class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-surface text-on-surface">
+
+    <!-- Navbar -->
+    <header class="sticky top-0 z-30 bg-surface-card border-b border-outline-subtle">
+      <div class="max-w-6xl mx-auto px-gutter-md md:px-gutter-lg py-gutter-sm md:py-gutter-md flex items-center justify-between gap-gutter-md">
+        <a href="index.html" class="flex items-center gap-gutter-sm shrink-0 rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <img src="assets/img/logo.png" alt="Logo Audisyo — Platform Informasi Pencari Bakat Indonesia" class="h-10 md:h-12 w-auto object-contain rounded-sm">
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="Navigasi utama" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="index.html" class="font-body text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change py-gutter-xs">Beranda</a>
+          <a href="kategori.html" class="font-body text-label-lg text-primary border-b-2 border-primary py-gutter-xs">Kategori Audisi</a>
+          <a href="kategori.html#arsip" class="font-body text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change py-gutter-xs">Arsip</a>
+          <a href="tutorial.html" class="font-body text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change py-gutter-xs">Tutorial</a>
+        </nav>
+
+        <!-- Desktop Auth Actions -->
+        <div class="hidden lg:flex items-center gap-gutter-sm shrink-0">
+          <a href="masuk.html" class="inline-flex items-center justify-center px-gutter-lg py-gutter-sm min-h-10 rounded-full bg-surface-card text-primary border border-outline-subtle font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span>Masuk</span>
+          </a>
+          <a href="masuk.html#daftar" class="inline-flex items-center justify-center px-gutter-lg py-gutter-sm min-h-10 rounded-full bg-primary text-on-primary font-body text-label-lg transition-colors duration-state-change ease-state-change hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span>Daftar</span>
+          </a>
+        </div>
+
+        <!-- Mobile Menu Toggle -->
+        <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu-panel" aria-label="Buka menu navigasi" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-subtle text-primary hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+        </button>
+      </div>
+
+      <!-- Mobile Menu Drawer -->
+      <div id="mobile-menu-panel" hidden class="lg:hidden border-t border-outline-subtle bg-surface-card px-gutter-md py-gutter-md">
+        <nav aria-label="Navigasi seluler" class="flex flex-col gap-gutter-sm mb-gutter-md">
+          <a href="index.html" class="px-gutter-md py-gutter-sm rounded text-on-surface hover:bg-surface-subtle font-body text-label-lg">Beranda</a>
+          <a href="kategori.html" class="px-gutter-md py-gutter-sm rounded bg-primary-container text-on-primary-container font-body text-label-lg">Kategori Audisi</a>
+          <a href="kategori.html#arsip" class="px-gutter-md py-gutter-sm rounded text-on-surface hover:bg-surface-subtle font-body text-label-lg">Arsip</a>
+          <a href="tutorial.html" class="px-gutter-md py-gutter-sm rounded text-on-surface hover:bg-surface-subtle font-body text-label-lg">Tutorial</a>
+        </nav>
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <a href="masuk.html" class="inline-flex items-center justify-center px-gutter-md py-gutter-sm min-h-11 rounded-full bg-surface-card text-primary border border-outline-subtle font-body text-label-lg">
+            <span>Masuk</span>
+          </a>
+          <a href="masuk.html#daftar" class="inline-flex items-center justify-center px-gutter-md py-gutter-sm min-h-11 rounded-full bg-primary text-on-primary font-body text-label-lg">
+            <span>Daftar</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 py-gutter-lg md:py-gutter-xl px-gutter-md md:px-gutter-lg">
+      <div class="max-w-6xl mx-auto flex flex-col gap-gutter-lg">
+
+        <!-- Contextual Back Navigation -->
+        <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+          <a href="kategori.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs min-h-10 rounded-full bg-surface-card border border-outline-subtle text-primary font-body text-label-lg hover:bg-primary-container transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+            <span>Kembali ke Kategori Audisi</span>
+          </a>
+          <a href="index.html" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change">
+            <span>Ke Beranda</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_right</span>
+          </a>
+        </div>
+
+        <!-- Hero Summary Card -->
+        <section aria-labelledby="audition-title" class="bg-surface-card rounded-xl border border-outline-subtle shadow-sm overflow-hidden">
+          <div class="grid grid-cols-1 lg:grid-cols-12">
+            <!-- Generic Illustration -->
+            <div class="lg:col-span-5 relative bg-surface-subtle aspect-[16/10] lg:aspect-auto lg:min-h-[320px] overflow-hidden">
+              <img src="assets/img/poster-the-icon-tegak.webp" alt="Ilustrasi musik vokal solo pop" class="w-full h-full object-cover">
+              <span class="absolute bottom-3 left-3 inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-surface-card/95 border border-outline-subtle font-body text-label-sm text-on-surface-muted">
+                <span class="material-symbols-outlined text-[16px] text-primary" aria-hidden="true">music_note</span>
+                <span>Ilustrasi tema musik</span>
+              </span>
+            </div>
+
+            <!-- Main Header Info & Actions -->
+            <div class="lg:col-span-7 p-gutter-lg md:p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-status-open-bg text-on-status-open-bg font-body text-label-sm">
+                    <span class="w-2 h-2 rounded-full bg-on-status-open-bg" aria-hidden="true"></span>
+                    <span>Status Buka</span>
+                  </span>
+                  <span class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-status-public-bg text-on-status-public-bg font-body text-label-sm">
+                    <span>Sumber publik</span>
+                  </span>
+                  <span class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-surface-subtle text-on-surface-subtle font-body text-label-sm">
+                    <span>Vokal solo pop</span>
+                  </span>
+                </div>
+
+                <div class="flex flex-col gap-gutter-xs">
+                  <h1 id="audition-title" class="font-display text-headline-lg md:text-display-lg-mobile text-on-surface text-balance">The Icon Indonesia Season 2</h1>
+                  <p class="font-body text-body-lg text-on-surface-muted flex items-center gap-gutter-xs">
+                    <span class="material-symbols-outlined text-[20px] text-primary" aria-hidden="true">tv</span>
+                    <span>Penyelenggara: <strong class="font-semibold text-on-surface">SCTV</strong></span>
+                  </p>
+                </div>
+
+                <!-- Key Highlights Strip -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md pt-gutter-sm">
+                  <div class="bg-surface rounded-lg border border-outline-subtle p-gutter-md flex items-start gap-gutter-sm">
+                    <span class="material-symbols-outlined text-primary text-[22px] mt-0.5" aria-hidden="true">event_available</span>
+                    <div>
+                      <p class="font-body text-label-sm text-on-surface-muted">Pendaftaran online</p>
+                      <p class="font-body text-label-lg text-primary tabular-nums">1 Okt – 31 Des 2026</p>
+                    </div>
+                  </div>
+                  <div class="bg-surface rounded-lg border border-outline-subtle p-gutter-md flex items-start gap-gutter-sm">
+                    <span class="material-symbols-outlined text-primary text-[22px] mt-0.5" aria-hidden="true">payments</span>
+                    <div>
+                      <p class="font-body text-label-sm text-on-surface-muted">Biaya pendaftaran</p>
+                      <p class="font-body text-label-lg text-on-surface">Gratis</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Primary CTA & Bookmark -->
+              <div class="flex flex-col gap-gutter-sm pt-gutter-md border-t border-outline-subtle">
+                <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-gutter-sm">
+                  <button id="official-register-btn" type="button" class="flex-1 inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm min-h-12 rounded-full bg-primary text-on-primary font-body text-label-lg transition-colors duration-state-change ease-state-change hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                    <span>Daftar di Situs Resmi</span>
+                    <span class="material-symbols-outlined text-[20px]" aria-hidden="true">open_in_new</span>
+                  </button>
+                  <button id="detail-bookmark-btn" type="button" aria-pressed="false" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm min-h-12 rounded-full bg-surface-card text-primary border border-outline-subtle font-body text-label-lg transition-colors duration-state-change hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                    <span class="material-symbols-outlined text-[20px]" aria-hidden="true">bookmark_border</span>
+                    <span id="bookmark-label">Simpan Bookmark</span>
+                  </button>
+                </div>
+
+                <!-- Disclaimer Label -->
+                <p class="inline-flex items-center gap-gutter-xs font-body text-label-sm text-on-surface-muted">
+                  <span class="material-symbols-outlined text-[16px] text-primary" aria-hidden="true">info</span>
+                  <span>Informasi dapat berubah, konfirmasikan ke penyelenggara</span>
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Detailed Information & Sidebar -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+
+          <!-- Left Column: Syarat, Catatan, Jadwal -->
+          <div class="lg:col-span-8 flex flex-col gap-gutter-lg">
+
+            <!-- Catatan Penting -->
+            <section aria-labelledby="catatan-heading" class="bg-accent-container/60 rounded-xl border border-outline-subtle p-gutter-lg flex items-start gap-gutter-md">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-card text-primary shrink-0 border border-outline-subtle">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">campaign</span>
+              </span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h2 id="catatan-heading" class="font-headline text-headline-sm text-on-surface">Catatan</h2>
+                <p class="font-body text-body-lg text-on-surface">
+                  Audisi tatap muka sudah berlalu, hanya jalur online yang masih dibuka.
+                </p>
+              </div>
+            </section>
+
+            <!-- Syarat Peserta -->
+            <section aria-labelledby="syarat-heading" class="bg-surface-card rounded-xl border border-outline-subtle p-gutter-lg md:p-gutter-xl shadow-sm flex flex-col gap-gutter-md">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-primary text-[24px]" aria-hidden="true">checklist</span>
+                <h2 id="syarat-heading" class="font-headline text-headline-md text-on-surface">Syarat Pendaftaran</h2>
+              </div>
+              <ul class="flex flex-col gap-gutter-sm">
+                <li class="flex items-start gap-gutter-sm p-gutter-md rounded-lg bg-surface border border-outline-subtle">
+                  <span class="material-symbols-outlined text-primary text-[20px] mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+                  <span class="font-body text-body-lg text-on-surface">WNI usia 14–25 tahun</span>
+                </li>
+                <li class="flex items-start gap-gutter-sm p-gutter-md rounded-lg bg-surface border border-outline-subtle">
+                  <span class="material-symbols-outlined text-primary text-[20px] mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+                  <span class="font-body text-body-lg text-on-surface">Mampu bernyanyi pop</span>
+                </li>
+                <li class="flex items-start gap-gutter-sm p-gutter-md rounded-lg bg-surface border border-outline-subtle">
+                  <span class="material-symbols-outlined text-primary text-[20px] mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+                  <span class="font-body text-body-lg text-on-surface">Tidak terikat label/manajemen</span>
+                </li>
+              </ul>
+            </section>
+
+            <!-- Ringkasan Jadwal & Lokasi -->
+            <section aria-labelledby="jadwal-heading" class="bg-surface-card rounded-xl border border-outline-subtle p-gutter-lg md:p-gutter-xl shadow-sm flex flex-col gap-gutter-md">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-primary text-[24px]" aria-hidden="true">calendar_month</span>
+                <h2 id="jadwal-heading" class="font-headline text-headline-md text-on-surface">Jadwal &amp; Lokasi Audisi</h2>
+              </div>
+              <dl class="divide-y divide-outline-subtle">
+                <div class="py-gutter-md flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-xs">
+                  <dt class="font-body text-body-md text-on-surface-muted">Jalur Online (Masih Dibuka)</dt>
+                  <dd class="font-body text-label-lg text-primary tabular-nums">1 Okt – 31 Des 2026 (Nasional)</dd>
+                </div>
+                <div class="py-gutter-md flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-xs">
+                  <dt class="font-body text-body-md text-on-surface-muted">Audisi Tatap Muka (Sudah Berlalu)</dt>
+                  <dd class="font-body text-body-md text-on-surface-subtle sm:text-right">22 Nov: Medan • 29 Nov: Bandung • 6 Des: Manado • 13 Des: Jakarta (2026)</dd>
+                </div>
+              </dl>
+            </section>
+          </div>
+
+          <!-- Right Column: Ringkasan Program & Tautan -->
+          <aside class="lg:col-span-4 flex flex-col gap-gutter-lg">
+            <section aria-labelledby="ringkasan-heading" class="bg-surface-card rounded-xl border border-outline-subtle p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+              <h2 id="ringkasan-heading" class="font-headline text-headline-sm text-on-surface">Ringkasan Informasi</h2>
+              <dl class="flex flex-col gap-gutter-sm text-body-md border-t border-outline-subtle pt-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <dt class="text-on-surface-muted">Penyelenggara</dt>
+                  <dd class="font-body text-label-lg text-on-surface text-right">SCTV</dd>
+                </div>
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <dt class="text-on-surface-muted">Kategori</dt>
+                  <dd class="font-body text-label-lg text-on-surface text-right">Vokal solo pop</dd>
+                </div>
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <dt class="text-on-surface-muted">Status</dt>
+                  <dd class="font-body text-label-sm text-on-status-open-bg bg-status-open-bg px-gutter-sm py-gutter-xs rounded-full">Buka</dd>
+                </div>
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <dt class="text-on-surface-muted">Pendaftaran online</dt>
+                  <dd class="font-body text-label-lg text-primary tabular-nums text-right shrink-0">1 Okt – 31 Des 2026</dd>
+                </div>
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <dt class="text-on-surface-muted">Biaya</dt>
+                  <dd class="font-body text-label-lg text-on-surface text-right">Gratis</dd>
+                </div>
+              </dl>
+              <div class="pt-gutter-md border-t border-outline-subtle">
+                <p class="font-body text-label-sm text-on-surface-muted leading-relaxed">
+                  Audisyo hanya menampilkan informasi audisi dari sumber publik resmi dan mengarahkan pendaftaran ke situs penyelenggara.
+                </p>
+              </div>
+            </section>
+          </aside>
+
+        </div>
+      </div>
+    </main>
+
+    <!-- Official Registration Info Toast / Feedback -->
+    <div id="action-feedback" hidden role="status" aria-live="polite" class="fixed bottom-5 right-5 z-40 max-w-sm bg-surface-card border border-primary rounded-xl shadow-lg p-gutter-md flex items-start gap-gutter-sm">
+      <span class="material-symbols-outlined text-primary text-[22px] shrink-0" aria-hidden="true">info</span>
+      <div class="flex-1">
+        <p id="feedback-title" class="font-body text-label-lg text-on-surface">Mengarahkan ke Situs Resmi SCTV</p>
+        <p id="feedback-desc" class="font-body text-body-md text-on-surface-muted">Pastikan kembali syarat dan batas waktu pendaftaran di laman resmi penyelenggara.</p>
+      </div>
+      <button id="close-feedback-btn" type="button" aria-label="Tutup pemberitahuan" class="text-on-surface-muted hover:text-on-surface">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+      </button>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-surface-card border-t border-outline-subtle py-gutter-xl px-gutter-md md:px-gutter-lg mt-auto">
+      <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-md">
+          <img src="assets/img/logo.png" alt="Logo Audisyo" class="h-10 w-auto object-contain rounded-sm">
+          <div>
+            <p class="font-headline text-headline-sm text-on-surface">Audisyo</p>
+            <p class="font-body text-body-md text-on-surface-muted">Platform Informasi Pencari Bakat Indonesia • Sumber publik per 24 Desember 2026</p>
+          </div>
+        </div>
+        <nav aria-label="Navigasi footer" class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="index.html" class="font-body text-body-md text-on-surface-muted hover:text-primary">Beranda</a>
+          <a href="kategori.html" class="font-body text-body-md text-on-surface-muted hover:text-primary">Kategori Audisi</a>
+          <a href="kategori.html#arsip" class="font-body text-body-md text-on-surface-muted hover:text-primary">Arsip</a>
+          <a href="tutorial.html" class="font-body text-body-md text-on-surface-muted hover:text-primary">Tutorial</a>
+        </nav>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="assets/js/data.js"></script>
+<script src="assets/js/pre.js"></script>
+<script>
+    (function () {
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenuPanel = document.getElementById('mobile-menu-panel');
+      if (mobileMenuBtn && mobileMenuPanel) {
+        mobileMenuBtn.addEventListener('click', function () {
+          const isHidden = mobileMenuPanel.hasAttribute('hidden');
+          if (isHidden) {
+            mobileMenuPanel.removeAttribute('hidden');
+            mobileMenuBtn.setAttribute('aria-expanded', 'true');
+          } else {
+            mobileMenuPanel.setAttribute('hidden', '');
+            mobileMenuBtn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      const bookmarkBtn = document.getElementById('detail-bookmark-btn');
+      const bookmarkLabel = document.getElementById('bookmark-label');
+      const actionFeedback = document.getElementById('action-feedback');
+      const feedbackTitle = document.getElementById('feedback-title');
+      const feedbackDesc = document.getElementById('feedback-desc');
+      const closeFeedbackBtn = document.getElementById('close-feedback-btn');
+      const officialRegisterBtn = document.getElementById('official-register-btn');
+
+      function showFeedback(title, desc) {
+        if (!actionFeedback) return;
+        if (feedbackTitle) feedbackTitle.textContent = title;
+        if (feedbackDesc) feedbackDesc.textContent = desc;
+        actionFeedback.removeAttribute('hidden');
+      }
+
+      if (closeFeedbackBtn && actionFeedback) {
+        closeFeedbackBtn.addEventListener('click', function () {
+          actionFeedback.setAttribute('hidden', '');
+        });
+      }
+
+      if (officialRegisterBtn) {
+        officialRegisterBtn.addEventListener('click', function () {
+          showFeedback(
+            'Simulasi: situs resmi ' + window.PROGRAM.organizer,
+            'Di versi asli, pendaftaran ' + window.PROGRAM.title + ' dilakukan di portal resmi penyelenggara. Prototipe ini tidak membuka situs luar.'
+          );
+        });
+      }
+
+      if (bookmarkBtn) {
+        bookmarkBtn.addEventListener('click', function () {
+          const pressed = bookmarkBtn.getAttribute('aria-pressed') === 'true';
+          const icon = bookmarkBtn.querySelector('.material-symbols-outlined');
+          if (pressed) {
+            bookmarkBtn.setAttribute('aria-pressed', 'false');
+            bookmarkBtn.classList.remove('bg-primary', 'text-on-primary');
+            bookmarkBtn.classList.add('bg-surface-card', 'text-primary');
+            if (icon) {
+              icon.textContent = 'bookmark_border';
+              icon.style.fontVariationSettings = "'FILL' 0";
+            }
+            if (bookmarkLabel) bookmarkLabel.textContent = 'Simpan Bookmark';
+            showFeedback('Dihapus dari Bookmark', window.PROGRAM.title + ' dihapus dari daftar tersimpan Anda.');
+          } else {
+            bookmarkBtn.setAttribute('aria-pressed', 'true');
+            bookmarkBtn.classList.remove('bg-surface-card', 'text-primary');
+            bookmarkBtn.classList.add('bg-primary', 'text-on-primary');
+            if (icon) {
+              icon.textContent = 'bookmark';
+              icon.style.fontVariationSettings = "'FILL' 1";
+            }
+            if (bookmarkLabel) bookmarkLabel.textContent = 'Tersimpan';
+            showFeedback('Disimpan ke Bookmark', window.PROGRAM.title + ' ditambahkan ke daftar audisi tersimpan Anda.');
+          }
+        });
+      }
+    })();
+  </script>
+
+<script src="assets/js/app.js"></script>
+</body></html>
